@@ -1,0 +1,43 @@
+Clara Rep: Hi there, thanks for joining the call! I'm Jessica from Clara Answers. How are you today?
+
+Client: Hey Jessica, I'm doing well. I'm Rick Delgado, owner of Guardian Alarm Services.
+
+Clara Rep: Nice to meet you, Rick. Tell me about Guardian Alarm Services — what do you all specialize in?
+
+Client: We're primarily a security alarm company. We do alarm system installation, alarm monitoring, access control systems, and CCTV installation. We also do some fire alarm work but that's maybe 20% of our business. Mostly it's security and intrusion detection.
+
+Clara Rep: How big is your team?
+
+Client: We've got about 12 technicians in the field and 3 people in the office. We're based in Dallas, Texas. Our office is at 4521 Commerce Street, Dallas, TX 75226.
+
+Clara Rep: Great. So what's driving your interest in Clara?
+
+Client: Two things. First, we miss too many calls during the day because our office staff is juggling multiple things — scheduling, dispatching, dealing with walk-ins. Second, we don't have great after-hours coverage. We have an on-call rotation but half the time calls go to voicemail and we lose potential customers.
+
+Clara Rep: Tell me about your hours of operation.
+
+Client: We're open Monday through Friday, 8 AM to 6 PM Central Time. But honestly, we get alarm calls 24/7 because monitoring never stops.
+
+Clara Rep: For after-hours situations, what constitutes an emergency?
+
+Client: If a customer's alarm system is going off and they can't disarm it — that's an emergency. If there's been a break-in or their access control is locking people out of their building — those are emergencies. Basically, anything where the customer's security is actively compromised.
+
+Clara Rep: And for those urgent situations after hours, who should the call go to?
+
+Client: Our after-hours line rings through to the on-call tech. The number is (214) 555-0891. If they don't pick up within about 45 seconds, try our backup guy at (214) 555-0445.
+
+Clara Rep: What about routine calls — new system inquiries, scheduling?
+
+Client: Just take a message. Name, number, what they need. We'll follow up next day.
+
+Clara Rep: Do you use any field service management software?
+
+Client: We use ConnectWise Manage for ticketing and scheduling. Would be great if calls could eventually feed into that but I know that's probably a separate conversation.
+
+Clara Rep: Absolutely, that's something we can discuss down the road. Let me show you how Clara handles a typical alarm emergency call...
+
+[Demo of Clara handling a mock alarm call]
+
+Client: I like it. Straightforward and professional. Let me think about it and I'll let you know by end of week.
+
+Clara Rep: Sounds good, Rick. Thanks for your time!

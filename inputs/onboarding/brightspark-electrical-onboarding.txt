@@ -1,0 +1,43 @@
+Clara Rep: Steve! Welcome to the onboarding call. Amanda here from Clara. Congrats on deciding to move forward with Clara for BrightSpark.
+
+Client: Thanks Amanda! Let's get this rolling. We need it yesterday.
+
+Clara Rep: Ha, I hear that a lot! Let's start with the basics. You mentioned Monday through Friday, 7 AM to 5 PM Mountain Standard Time. Arizona, no daylight saving. Correct?
+
+Client: Yep, that's all right. MST year-round. No DST. We also want to formally add Saturday hours — 8 AM to 1 PM. We've been doing Saturday work for a while now and the calls should be routed as business hours during that window.
+
+Clara Rep: Makes sense. What's your physical address?
+
+Client: 1205 East Washington Street, Suite 200, Phoenix, AZ 85034.
+
+Clara Rep: Got it. Now let's talk emergencies. You mentioned total power loss, exposed live wires, electrical fires, and generator failures.
+
+Client: Those are the big ones. Let me add a few more now that I've thought about it:
+1. Complete power loss at a commercial facility — they have no electricity.
+2. Exposed live wires or downed power lines on the property.
+3. Electrical fire or smell of burning from an electrical panel.
+4. Generator failure during a power outage, especially for medical facilities, data centers, or refrigeration businesses.
+5. Electrical arcing or sparking from any electrical equipment.
+6. Electrocution risk — someone received a shock from equipment.
+
+One rule: if someone calls about a standard electrical outlet not working or a light that went out, that is NOT an emergency, even at night. Those can wait.
+
+Clara Rep: Understood. Routing for emergencies — you had (602) 555-0789 as the main line and your cell (602) 555-0456 as backup. Changes?
+
+Client: We've restructured a bit. Primary is still (602) 555-0789 — that's our on-call line and it rings all the on-call techs simultaneously now. If nobody picks up after 30 seconds, try my cell at (602) 555-0456. If I don't answer — which is rare — try our operations manager, Diana, at (602) 555-0333.
+
+Clara Rep: Three-tier routing. How long on each?
+
+Client: 30 seconds on the first number, 30 seconds on mine, 30 seconds on Diana's. If all fail, tell the caller we're sending a text to the entire team and someone will call back within 20 minutes.
+
+Clara Rep: What about Jobber — any rules there?
+
+Client: No automated job creation in Jobber. Just collect the info and our office will enter it manually. We've had bad experiences with automated systems creating duplicate jobs.
+
+Clara Rep: Any other special instructions?
+
+Client: Yeah, two things. First, if a caller says it's a commercial facility like a restaurant or store, ask if they've contacted the power company already. It helps us know if it's a BrightSpark issue or a utility issue. Second, if someone calls about solar panel work, let them know we don't do solar and recommend they find a solar-specific contractor. Don't just take a message for something we can't do.
+
+Clara Rep: Smart. We'll have BrightSpark's agent ready for testing by next Wednesday.
+
+Client: Perfect. Thanks Amanda!

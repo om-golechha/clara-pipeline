@@ -1,0 +1,183 @@
+{
+  "account_id": "summit-hvac-16ef38",
+  "company_name": "Summit HVAC",
+  "updated_at": "2026-03-04T16:11:32.386Z",
+  "version_transition": "v1 → v2",
+  "total_changes": 14,
+  "changes": [
+    {
+      "field": "business_hours.end",
+      "type": "modified",
+      "old_value": "6:00 PM",
+      "new_value": "4:00 AM",
+      "description": "Modified: business_hours.end"
+    },
+    {
+      "field": "office_address",
+      "type": "modified",
+      "old_value": "911 if they smell gas st",
+      "new_value": "5150 South Federal Boulevard",
+      "description": "Modified: office_address"
+    },
+    {
+      "field": "location",
+      "type": "modified",
+      "old_value": "Denver, Colorado",
+      "new_value": "Denver",
+      "description": "Modified: location"
+    },
+    {
+      "field": "emergency_definition",
+      "type": "modified",
+      "old_value": [
+        "What's an emergency for Summit?",
+        "Also, a gas leak or gas smell — that's life safety.",
+        "Carbon monoxide detector going off near HVAC equipment.",
+        "If the call is about a gas leak specifically, we actually want to tell the caller to also call the gas company and 911 if they smell gas strongly.",
+        "For non-emergency after-hours calls?",
+        "Let me show you a quick demo of how Clara would handle a \"no heat\" emergency call in the middle of the night..."
+      ],
+      "new_value": [
+        "Let me read them back: no heat in winter, gas leak or gas smell, AC failure during heat wave with medical conditions, carbon monoxide detector going off near HVAC equipment, and boiler making unusual noises or leaking.",
+        "No heat when outdoor temperature is below 40°F — life safety issue.",
+        "Gas leak or gas smell — always an emergency, always.",
+        "Carbon monoxide alarm going off associated with any HVAC equipment.",
+        "Conditional: AC failure in a normal commercial space during summer heat is urgent but not \"drop everything\" emergency unless there's a health risk.",
+        "For gas leaks specifically, you wanted Clara to also advise calling the gas company and 911?",
+        "I'm going to connect you with our emergency technician right away.",
+        "If the caller mentions gas smell or gas leak, Clara should immediately say: \"For your safety, if you smell gas strongly, please leave the building immediately and call 911 and your gas company.",
+        "If all fail, tell the caller: \"Our emergency team has been notified and will call you back within 15 minutes."
+      ],
+      "added": [
+        "Let me read them back: no heat in winter, gas leak or gas smell, AC failure during heat wave with medical conditions, carbon monoxide detector going off near HVAC equipment, and boiler making unusual noises or leaking.",
+        "No heat when outdoor temperature is below 40°F — life safety issue.",
+        "Gas leak or gas smell — always an emergency, always.",
+        "Carbon monoxide alarm going off associated with any HVAC equipment.",
+        "Conditional: AC failure in a normal commercial space during summer heat is urgent but not \"drop everything\" emergency unless there's a health risk.",
+        "For gas leaks specifically, you wanted Clara to also advise calling the gas company and 911?",
+        "I'm going to connect you with our emergency technician right away.",
+        "If the caller mentions gas smell or gas leak, Clara should immediately say: \"For your safety, if you smell gas strongly, please leave the building immediately and call 911 and your gas company.",
+        "If all fail, tell the caller: \"Our emergency team has been notified and will call you back within 15 minutes."
+      ],
+      "removed": [
+        "What's an emergency for Summit?",
+        "Also, a gas leak or gas smell — that's life safety.",
+        "Carbon monoxide detector going off near HVAC equipment.",
+        "If the call is about a gas leak specifically, we actually want to tell the caller to also call the gas company and 911 if they smell gas strongly.",
+        "For non-emergency after-hours calls?",
+        "Let me show you a quick demo of how Clara would handle a \"no heat\" emergency call in the middle of the night..."
+      ],
+      "description": "Modified array: emergency_definition"
+    },
+    {
+      "field": "emergency_routing_rules.who_to_call",
+      "type": "modified",
+      "old_value": [
+        "(303) 555-0667",
+        "(303) 555-0200"
+      ],
+      "new_value": [
+        "(303) 555-0667",
+        "(303) 555-0200",
+        "(303) 555-0178"
+      ],
+      "added": [
+        "(303) 555-0178"
+      ],
+      "removed": [],
+      "description": "Modified array: emergency_routing_rules.who_to_call"
+    },
+    {
+      "field": "emergency_routing_rules.order",
+      "type": "modified",
+      "old_value": [
+        "1. (303) 555-0667",
+        "2. (303) 555-0200"
+      ],
+      "new_value": [
+        "1. (303) 555-0667",
+        "2. (303) 555-0200",
+        "3. (303) 555-0178"
+      ],
+      "added": [
+        "3. (303) 555-0178"
+      ],
+      "removed": [],
+      "description": "Modified array: emergency_routing_rules.order"
+    },
+    {
+      "field": "emergency_routing_rules.fallback",
+      "type": "modified",
+      "old_value": "If they don't answer, try our dispatcher at (303) 555-0200.",
+      "new_value": "fallback.",
+      "description": "Modified: emergency_routing_rules.fallback"
+    },
+    {
+      "field": "call_transfer_rules.fail_message",
+      "type": "modified",
+      "old_value": "If they don't answer, try our dispatcher at (303) 555-0200.",
+      "new_value": "fallback.",
+      "description": "Modified: call_transfer_rules.fail_message"
+    },
+    {
+      "field": "integration_constraints",
+      "type": "modified",
+      "old_value": [],
+      "new_value": [
+        "Client: Don't create jobs automatically in ServiceTitan. We want to manually triage calls first. Maybe after we're comfortable with Clara for a few weeks, we'll turn that on."
+      ],
+      "added": [
+        "Client: Don't create jobs automatically in ServiceTitan. We want to manually triage calls first. Maybe after we're comfortable with Clara for a few weeks, we'll turn that on."
+      ],
+      "removed": [],
+      "description": "Modified array: integration_constraints"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "type": "modified",
+      "old_value": [
+        "Call transfer timeout not specified",
+        "Integration constraints not discussed"
+      ],
+      "new_value": [
+        "Transfer timeout still not specified"
+      ],
+      "added": [
+        "Transfer timeout still not specified"
+      ],
+      "removed": [
+        "Call transfer timeout not specified",
+        "Integration constraints not discussed"
+      ],
+      "description": "Modified array: questions_or_unknowns"
+    },
+    {
+      "field": "version",
+      "type": "modified",
+      "old_value": "v1",
+      "new_value": "v2",
+      "description": "Modified: version"
+    },
+    {
+      "field": "source",
+      "type": "modified",
+      "old_value": "demo_call_transcript",
+      "new_value": "onboarding_transcript",
+      "description": "Modified: source"
+    },
+    {
+      "field": "source_file",
+      "type": "modified",
+      "old_value": "summit-hvac-demo.txt",
+      "new_value": "summit-hvac-onboarding.txt",
+      "description": "Modified: source_file"
+    },
+    {
+      "field": "updated_at",
+      "type": "modified",
+      "old_value": "2026-03-04T16:11:32.367Z",
+      "new_value": "2026-03-04T16:11:32.385Z",
+      "description": "Modified: updated_at"
+    }
+  ]
+}

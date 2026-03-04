@@ -1,0 +1,78 @@
+{
+  "account_id": "summit-hvac-16ef38",
+  "company_name": "Summit HVAC",
+  "contact_name": "Lisa Nakamura",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "start": "7:00 AM",
+    "end": "4:00 AM",
+    "timezone": "Mountain Time"
+  },
+  "office_address": "5150 South Federal Boulevard",
+  "location": "Denver",
+  "services_supported": [
+    "hvac",
+    "maintenance"
+  ],
+  "services_not_offered": [],
+  "team_size": "",
+  "emergency_definition": [
+    "Let me read them back: no heat in winter, gas leak or gas smell, AC failure during heat wave with medical conditions, carbon monoxide detector going off near HVAC equipment, and boiler making unusual noises or leaking.",
+    "No heat when outdoor temperature is below 40°F — life safety issue.",
+    "Gas leak or gas smell — always an emergency, always.",
+    "Carbon monoxide alarm going off associated with any HVAC equipment.",
+    "Conditional: AC failure in a normal commercial space during summer heat is urgent but not \"drop everything\" emergency unless there's a health risk.",
+    "For gas leaks specifically, you wanted Clara to also advise calling the gas company and 911?",
+    "I'm going to connect you with our emergency technician right away.",
+    "If the caller mentions gas smell or gas leak, Clara should immediately say: \"For your safety, if you smell gas strongly, please leave the building immediately and call 911 and your gas company.",
+    "If all fail, tell the caller: \"Our emergency team has been notified and will call you back within 15 minutes."
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(303) 555-0667",
+      "(303) 555-0200",
+      "(303) 555-0178"
+    ],
+    "order": [
+      "1. (303) 555-0667",
+      "2. (303) 555-0200",
+      "3. (303) 555-0178"
+    ],
+    "fallback": "fallback."
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect_info",
+    "details": "non-emergency after-hours calls?\n\nClient: Take a message and we'll get back to them next business day."
+  },
+  "call_transfer_rules": {
+    "timeouts": "",
+    "retries": "",
+    "fail_message": "fallback."
+  },
+  "integration_constraints": [
+    "Client: Don't create jobs automatically in ServiceTitan. We want to manually triage calls first. Maybe after we're comfortable with Clara for a few weeks, we'll turn that on."
+  ],
+  "crm": "ServiceTitan",
+  "after_hours_flow_summary": "after-hours calls, especially in winter. When someone's furnace goes out at 10 PM and it's negative 5 outside, they need help fast. Right now, they call us, get voicemail, and then call someone else. after-hours emergencies, who do you want Clara to contact?\n\nClient: We have a rotating on-call schedule. The on-call tech number is (303) 555-0667. If they don't answer, try our dispatcher at (303) 555-0200. after-hours calls?\n\nClient: Take a message and we'll get back to them next business day. Or next Monday if it's Saturday afternoon.\n\nClara Rep: Any specific software you use?\n\nClient: We're on ServiceTitan for dispatching and invoicing.",
+  "office_hours_flow_summary": "",
+  "booking_rules": [],
+  "vip_routing": [],
+  "questions_or_unknowns": [
+    "Transfer timeout still not specified"
+  ],
+  "notes": "Updated from onboarding transcript. Onboarding data takes precedence over demo assumptions.",
+  "version": "v2",
+  "source": "onboarding_transcript",
+  "source_file": "summit-hvac-onboarding.txt",
+  "created_at": "2026-03-04T16:11:32.367Z",
+  "updated_at": "2026-03-04T16:11:32.385Z"
+}

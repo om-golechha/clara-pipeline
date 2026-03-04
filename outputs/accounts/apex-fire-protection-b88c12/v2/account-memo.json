@@ -1,0 +1,78 @@
+{
+  "account_id": "apex-fire-protection-b88c12",
+  "company_name": "Apex Fire Protection",
+  "contact_name": "Mike Thompson",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "7:30 AM",
+    "end": "5:00 PM",
+    "timezone": "Eastern Time (ET)"
+  },
+  "office_address": "2847 Peachtree Industrial Blvd",
+  "location": "Atlanta",
+  "services_supported": [
+    "fire_protection",
+    "sprinkler",
+    "alarm",
+    "inspection"
+  ],
+  "services_not_offered": [],
+  "team_size": "",
+  "emergency_definition": [
+    "We also have a half day on Saturday — 8 AM to 12 PM — for emergency pickups and parts.",
+    "You mentioned sprinkler leaks and fire alarms that won't reset.",
+    "Active sprinkler leak or sprinkler head break with water flowing.",
+    "Fire alarm system in active alarm that cannot be reset.",
+    "Any impairment to a fire protection system in an occupied building — like a sprinkler system down in a hospital.",
+    "Even if someone says it's urgent, extinguisher requests should always be treated as non-emergency.",
+    "For fire alarm and fire extinguisher jobs, those can be created automatically once we get the integration set up.",
+    "Also, if anyone from the fire department calls, that should always be treated as priority, even if it's technically not an emergency."
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(404) 555-0187",
+      "(404) 555-0299",
+      "(404) 555-0234"
+    ],
+    "order": [
+      "1. (404) 555-0187",
+      "2. (404) 555-0299",
+      "3. (404) 555-0234"
+    ],
+    "fallback": ""
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect_info",
+    "details": "non-emergency."
+  },
+  "call_transfer_rules": {
+    "timeouts": "",
+    "retries": "",
+    "fail_message": ""
+  },
+  "integration_constraints": [
+    "Client: Yes, very important. Clara should never create sprinkler jobs in ServiceTrade. Sprinkler work always goes through our dispatch team manually. For fire alarm and fire extinguisher jobs, those can be created automatically once we get the integration set up. But for now, just collect the info."
+  ],
+  "crm": "ServiceTrade",
+  "after_hours_flow_summary": "after hours. We get emergency calls at all hours — sprinkler leaks, fire alarms going off, and our current answering service just takes messages. They don't know how to triage or route anything. after hours, what happens currently when someone calls?\n\nClient: Right now, they get a basic voicemail or the answering service picks up and takes a message. Then they email or text us, and our on-call technician has to figure out if it's a real emergency. It's inefficient. after hours?\n\nClient: If it's not an emergency — like someone wants to schedule an inspection or get a quote — just collect their info and let them know we'll call back the next business day. Simple.\n\nClara Rep: Makes sense. after-hours emergency calls...",
+  "office_hours_flow_summary": "",
+  "booking_rules": [],
+  "vip_routing": [],
+  "questions_or_unknowns": [
+    "Transfer timeout still not specified"
+  ],
+  "notes": "Updated from onboarding transcript. Onboarding data takes precedence over demo assumptions.",
+  "version": "v2",
+  "source": "onboarding_transcript",
+  "source_file": "apex-fire-protection-onboarding.txt",
+  "created_at": "2026-03-04T16:11:32.353Z",
+  "updated_at": "2026-03-04T16:11:32.370Z"
+}

@@ -1,0 +1,54 @@
+Clara Rep: Hi Jennifer! Welcome to the TrueFlow Sprinkler Systems onboarding call. Tom here again from Clara.
+
+Client: Hey Tom! We got approval and we're ready to go.
+
+Clara Rep: Excellent! Let's configure everything properly. First, business hours — you said Monday through Friday, 8 AM to 4:30 PM Eastern?
+
+Client: That's correct. No changes there. We don't work weekends except for emergency call-outs.
+
+Clara Rep: And your office is in Newark, New Jersey. Do you have a specific address?
+
+Client: Yes, we're at 783 Raymond Boulevard, Suite 400, Newark, NJ 07102.
+
+Clara Rep: Perfect. Now let's lock down the emergency definitions. You mentioned active water flow, systems taken out of service, FDC issues, and impairments in high-rises or hospitals.
+
+Client: Right. Let me be really precise about this because it matters:
+
+True emergencies:
+1. Active water flow from any sprinkler system — wet, dry, or pre-action.
+2. A sprinkler system that has been shut down or impaired in an occupied building.
+3. Fire department connection issues, including caps missing, damage, or fire department reporting they can't connect.
+4. Any sprinkler system impairment in a high-priority occupancy — hospitals, nursing homes, high-rises, schools.
+5. Frozen pipes in a dry sprinkler system that could lead to a system failure.
+
+NOT emergencies (even if the caller is stressed):
+- Inspection scheduling, even if it's "overdue" or "the fire marshal is coming."
+- Quotes for new systems.
+- Minor valve leaks that are contained and not causing damage.
+- Requests for sprinkler head replacements when there's no active issue.
+
+Clara Rep: That's incredibly detailed and helpful. What about routing?
+
+Client: Carlos is still the primary on-call. His cell is (973) 555-0312. But we've added a second on-call rotation. If Carlos doesn't pick up, try Maria at (973) 555-0488. She's our new supervisor. After Maria, try the office emergency line at (973) 555-0100.
+
+Clara Rep: How long should we try each number?
+
+Client: 45 seconds each. If all three fail, tell the caller: "I've notified our emergency team and someone will call you back within 10 minutes. If the situation involves active water flow, please shut off the main water supply valve if you can locate it safely."
+
+Clara Rep: So you want the agent to provide safety guidance if the transfer fails. That's a good idea.
+
+Client: Right. For active water flow situations only. Don't tell people to mess with valves for other situations.
+
+Clara Rep: Noted. ServiceTrade — any updates from what we discussed?
+
+Client: Same rule as before. Never create sprinkler jobs in ServiceTrade automatically. Everything sprinkler goes through our dispatch. We might eventually set up automatic ticket creation for inspection requests only, but not yet.
+
+Clara Rep: Any other rules or constraints?
+
+Client: Yes — if someone calls about a fire alarm issue, not a sprinkler issue, let them know we do sprinklers only and suggest they call a fire alarm company. Don't just hang up on them, but be clear we can't help with alarms.
+
+Client: Also, we service multiple states, so always ask for the building address and state. That determines which of our crews handles it.
+
+Clara Rep: Great. We'll have your agent configured and ready for testing next week.
+
+Client: Awesome. Thanks Tom!

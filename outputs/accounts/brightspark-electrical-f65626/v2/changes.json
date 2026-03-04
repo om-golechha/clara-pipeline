@@ -1,0 +1,184 @@
+{
+  "account_id": "brightspark-electrical-f65626",
+  "company_name": "Brightspark Electrical",
+  "updated_at": "2026-03-04T16:11:32.382Z",
+  "version_transition": "v1 → v2",
+  "total_changes": 14,
+  "changes": [
+    {
+      "field": "company_name",
+      "type": "modified",
+      "old_value": "BrightSpark Electrical",
+      "new_value": "Brightspark Electrical",
+      "description": "Modified: company_name"
+    },
+    {
+      "field": "office_address",
+      "type": "confirmed",
+      "old_value": "",
+      "new_value": "1205 East Washington Street",
+      "description": "Confirmed: office_address (was unknown, now set)"
+    },
+    {
+      "field": "services_supported",
+      "type": "modified",
+      "old_value": [
+        "electrical",
+        "renovation",
+        "service_calls"
+      ],
+      "new_value": [
+        "electrical"
+      ],
+      "added": [],
+      "removed": [
+        "renovation",
+        "service_calls"
+      ],
+      "description": "Modified array: services_supported"
+    },
+    {
+      "field": "emergency_definition",
+      "type": "modified",
+      "old_value": [
+        "We do everything — new construction wiring, panel upgrades, lighting installations, generator installs, troubleshooting, and emergency electrical work.",
+        "Clara Rep: What would you consider an electrical emergency?",
+        "A generator failure during a power outage — especially for businesses that depend on backup power like medical offices.",
+        "Electrical fires or burning smell from panels.",
+        "Clara Rep: And if someone calls after hours with a real emergency, who should Clara try to reach?",
+        "Client: First try our main emergency line, which is (602) 555-0789.",
+        "Clara Rep: And non-emergency after-hours calls?",
+        "[Clara demonstrates handling an emergency power outage call]"
+      ],
+      "new_value": [
+        "You mentioned total power loss, exposed live wires, electrical fires, and generator failures.",
+        "Electrical fire or smell of burning from an electrical panel.",
+        "Generator failure during a power outage, especially for medical facilities, data centers, or refrigeration businesses.",
+        "One rule: if someone calls about a standard electrical outlet not working or a light that went out, that is NOT an emergency, even at night."
+      ],
+      "added": [
+        "You mentioned total power loss, exposed live wires, electrical fires, and generator failures.",
+        "Electrical fire or smell of burning from an electrical panel.",
+        "Generator failure during a power outage, especially for medical facilities, data centers, or refrigeration businesses.",
+        "One rule: if someone calls about a standard electrical outlet not working or a light that went out, that is NOT an emergency, even at night."
+      ],
+      "removed": [
+        "We do everything — new construction wiring, panel upgrades, lighting installations, generator installs, troubleshooting, and emergency electrical work.",
+        "Clara Rep: What would you consider an electrical emergency?",
+        "A generator failure during a power outage — especially for businesses that depend on backup power like medical offices.",
+        "Electrical fires or burning smell from panels.",
+        "Clara Rep: And if someone calls after hours with a real emergency, who should Clara try to reach?",
+        "Client: First try our main emergency line, which is (602) 555-0789.",
+        "Clara Rep: And non-emergency after-hours calls?",
+        "[Clara demonstrates handling an emergency power outage call]"
+      ],
+      "description": "Modified array: emergency_definition"
+    },
+    {
+      "field": "emergency_routing_rules.who_to_call",
+      "type": "modified",
+      "old_value": [
+        "(602) 555-0789",
+        "(602) 555-0456"
+      ],
+      "new_value": [
+        "(602) 555-0789",
+        "(602) 555-0456",
+        "(602) 555-0333"
+      ],
+      "added": [
+        "(602) 555-0333"
+      ],
+      "removed": [],
+      "description": "Modified array: emergency_routing_rules.who_to_call"
+    },
+    {
+      "field": "emergency_routing_rules.order",
+      "type": "modified",
+      "old_value": [
+        "1. (602) 555-0789",
+        "2. (602) 555-0456"
+      ],
+      "new_value": [
+        "1. (602) 555-0789",
+        "2. (602) 555-0456",
+        "3. (602) 555-0333"
+      ],
+      "added": [
+        "3. (602) 555-0333"
+      ],
+      "removed": [],
+      "description": "Modified array: emergency_routing_rules.order"
+    },
+    {
+      "field": "emergency_routing_rules.fallback",
+      "type": "modified",
+      "old_value": "backup power like medical offices.",
+      "new_value": "backup.",
+      "description": "Modified: emergency_routing_rules.fallback"
+    },
+    {
+      "field": "call_transfer_rules.fail_message",
+      "type": "modified",
+      "old_value": "backup power like medical offices.",
+      "new_value": "backup.",
+      "description": "Modified: call_transfer_rules.fail_message"
+    },
+    {
+      "field": "integration_constraints",
+      "type": "modified",
+      "old_value": [],
+      "new_value": [
+        "Client: No automated job creation in Jobber. Just collect the info and our office will enter it manually. We've had bad experiences with automated systems creating duplicate jobs."
+      ],
+      "added": [
+        "Client: No automated job creation in Jobber. Just collect the info and our office will enter it manually. We've had bad experiences with automated systems creating duplicate jobs."
+      ],
+      "removed": [],
+      "description": "Modified array: integration_constraints"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "type": "modified",
+      "old_value": [
+        "Exact billing/office address not confirmed",
+        "Integration constraints not discussed"
+      ],
+      "new_value": [],
+      "added": [],
+      "removed": [
+        "Exact billing/office address not confirmed",
+        "Integration constraints not discussed"
+      ],
+      "description": "Modified array: questions_or_unknowns"
+    },
+    {
+      "field": "version",
+      "type": "modified",
+      "old_value": "v1",
+      "new_value": "v2",
+      "description": "Modified: version"
+    },
+    {
+      "field": "source",
+      "type": "modified",
+      "old_value": "demo_call_transcript",
+      "new_value": "onboarding_transcript",
+      "description": "Modified: source"
+    },
+    {
+      "field": "source_file",
+      "type": "modified",
+      "old_value": "brightspark-electrical-demo.txt",
+      "new_value": "brightspark-electrical-onboarding.txt",
+      "description": "Modified: source_file"
+    },
+    {
+      "field": "updated_at",
+      "type": "modified",
+      "old_value": "2026-03-04T16:11:32.364Z",
+      "new_value": "2026-03-04T16:11:32.380Z",
+      "description": "Modified: updated_at"
+    }
+  ]
+}

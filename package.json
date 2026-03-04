@@ -1,0 +1,19 @@
+{
+    "name": "clara-pipeline",
+    "version": "1.0.0",
+    "description": "Zero-cost automation pipeline for Clara Answers — AI voice agent configuration",
+    "main": "scripts/batch-run.js",
+    "scripts": {
+        "pipeline-a": "node scripts/pipeline-a.js",
+        "pipeline-b": "node scripts/pipeline-b.js",
+        "batch": "node scripts/batch-run.js",
+        "dashboard": "node scripts/serve-dashboard.js"
+    },
+    "keywords": [
+        "clara",
+        "retell",
+        "voice-agent",
+        "automation"
+    ],
+    "license": "MIT"
+}

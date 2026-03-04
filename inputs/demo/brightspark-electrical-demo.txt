@@ -1,0 +1,43 @@
+Clara Rep: Hello! Thanks for hopping on this demo call. I'm Amanda from Clara Answers. What's your name?
+
+Client: Hey Amanda, I'm Steve Kowalski. I run BrightSpark Electrical Services.
+
+Clara Rep: Hi Steve! Tell me about BrightSpark.
+
+Client: We're a commercial and residential electrical contractor out here in Phoenix, Arizona. We do everything — new construction wiring, panel upgrades, lighting installations, generator installs, troubleshooting, and emergency electrical work. We've been around for 8 years.
+
+Clara Rep: What made you reach out to learn about Clara?
+
+Client: We've been growing fast and our phone situation is getting out of control. We've got two office admins but they can't keep up. Sometimes calls ring 10 times before someone picks up. And after hours — forget about it. We have an on-call electrician but customers just get voicemail and half of them hang up and call a competitor.
+
+Clara Rep: That lost revenue adds up fast. What are your business hours?
+
+Client: Monday through Friday, 7 AM to 5 PM. Sometimes we work Saturdays but that's more by appointment. Arizona time zone — Mountain Standard Time, and we don't do daylight saving time.
+
+Clara Rep: What would you consider an electrical emergency?
+
+Client: Total power loss at a commercial facility. Exposed live wires. Electrical fires or burning smell from panels. A generator failure during a power outage — especially for businesses that depend on backup power like medical offices. Those are the big ones.
+
+Clara Rep: And if someone calls after hours with a real emergency, who should Clara try to reach?
+
+Client: First try our main emergency line, which is (602) 555-0789. That rings to whoever is on call. If no answer after 30 seconds, try my cell directly — (602) 555-0456. I'm always available as the last resort.
+
+Clara Rep: And non-emergency after-hours calls?
+
+Client: Just collect their name, number, and what they need. We'll call back Monday through Friday.
+
+Clara Rep: Any software or systems you use for managing work?
+
+Client: We use Jobber for scheduling and invoicing. Nothing too fancy.
+
+Clara Rep: Perfect. Let me run through a demo scenario...
+
+[Clara demonstrates handling an emergency power outage call]
+
+Client: That's slick. How fast can we get this set up?
+
+Clara Rep: Usually within a week or two. If you're ready to move forward, we can start the onboarding process right away.
+
+Client: Yeah, let's do it. What do I need to do?
+
+Clara Rep: Great! We'll send you an onboarding form and schedule a configuration call. We'll have you up and running soon.

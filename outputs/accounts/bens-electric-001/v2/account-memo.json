@@ -1,0 +1,112 @@
+{
+    "account_id": "bens-electric-001",
+    "company_name": "Ben's Electric Solutions",
+    "contact_name": "Ben Penoyer",
+    "contact_email": "ben@benselectricsolutionsteam.com",
+    "notification_email": "info@benselectricsolutionsteam.com",
+    "contact_role": "Owner / Sole Proprietor",
+    "business_hours": {
+        "days": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+        ],
+        "start": "8:30 AM",
+        "end": "5:00 PM",
+        "timezone": "Mountain Time (MT) — Calgary, Alberta"
+    },
+    "office_address": "",
+    "location": "Calgary, Alberta, Canada",
+    "services_supported": [
+        "Service calls and small odd jobs",
+        "Renovations and troubleshooting",
+        "EV charger installations",
+        "Hot tub hookups (electrical side only)",
+        "Panel changes",
+        "Outlet replacements",
+        "Aluminum wiring mitigation",
+        "Tenant improvement (commercial)",
+        "Custom home electrical",
+        "LED lighting"
+    ],
+    "services_not_offered": [
+        "Gemstone lights (explicitly turned down)",
+        "Full hot tub installation (only electrical side)"
+    ],
+    "service_call_fee": {
+        "callout_fee": "$115",
+        "hourly_rate": "$98/hour (residential)",
+        "billing_increment": "Half-hour increments",
+        "first_half_hour": "~$164 (callout + first half hour)",
+        "mention_policy": "Only mention if customer asks — do not proactively state on every call"
+    },
+    "team_size": "3 journeymen, 2 subcontractors, 1 apprentice position (currently vacant), 1 incoming operations manager (Greg), plus Ben himself. 3 company work vans.",
+    "emergency_definition": [
+        "Not equipped for general emergency services",
+        "Will respond to emergencies for regular property managers and general contractors only",
+        "One VIP customer: G&M Pressure Washing (Shelley K) — manages ~20 gas stations (Chevron, SOS) around Calgary — pump failures require immediate response",
+        "Non-emergency after-hours calls are deferred to next business day"
+    ],
+    "emergency_routing_rules": {
+        "who_to_call": [
+            "Ben Penoyer (owner — personally handles after-hours emergencies)"
+        ],
+        "order": [
+            "1. Ben Penoyer (cell — number to be provided once second personal line is set up)"
+        ],
+        "fallback": "If Ben is unreachable, collect caller details and assure urgent callback"
+    },
+    "non_emergency_routing_rules": {
+        "action": "defer",
+        "details": "Collect caller information and follow up next business day"
+    },
+    "call_transfer_rules": {
+        "timeouts": "30 seconds",
+        "retries": "1",
+        "fail_message": "I apologize, Ben is not available right now. Let me take your details and someone will call you back as soon as possible."
+    },
+    "integration_constraints": [
+        "Jobber CRM integration is IN PROGRESS — not currently live with Clara"
+    ],
+    "crm": "Jobber",
+    "after_hours_flow_summary": "Ben is the only person on call after hours. General after-hours emergency dispatch is NOT provided. The sole exception is G&M Pressure Washing (property manager Shelley K), who manages approximately 20 gas stations (Chevron, SOS) around Calgary. If G&M or their properties call with an emergency (e.g., pump failure), the call should be patched through to Ben immediately. All other after-hours callers should be told the office is closed and their details collected for next business day follow-up.",
+    "office_hours_flow_summary": "Ben is currently the sole person handling incoming calls during business hours (Monday-Friday, 8:30 AM - 5:00 PM MT). Regular contractors have direct numbers for field team members. New clients, service calls, and general inquiries all go through Ben. Clara should handle initial screening and only transfer if caller specifically requests to speak to someone or if it's a critical matter.",
+    "booking_rules": [
+        "Clara can suggest preferred job dates and times",
+        "Clara cannot confirm actual job appointments (field schedule is managed in Jobber)",
+        "Site visits for estimates may be proposed by Clara"
+    ],
+    "vip_routing": [
+        "G&M Pressure Washing / Shelley K — manages Chevron and SOS gas stations — emergency calls should be patched through to Ben immediately, even after hours",
+        "Some preferred contacts should ring Ben directly (to be configured with specific numbers)"
+    ],
+    "phone_setup": {
+        "current": "Ben's personal cell is also the business number",
+        "planned": "Getting a second personal phone — business line will remain the main Clara line",
+        "device": "Android",
+        "forwarding": "Calls forwarded to Clara when Ben doesn't answer or declines — until second number is set up",
+        "transfer_target": "Once second personal number is active, Clara transfers to that number"
+    },
+    "questions_or_unknowns": [
+        "Ben's second personal phone number (for call transfers) — not yet set up",
+        "Greg's contact details and start date for call routing — not confirmed",
+        "Exact office/billing address — not confirmed",
+        "Whether Clara should handle outbound calls or only inbound",
+        "Shelley K's direct phone number and G&M Pressure Washing contact details — Ben provided in chat (not in transcript)"
+    ],
+    "plan_details": {
+        "plan": "$249/month, Starter Plan",
+        "duration": "3 months",
+        "minutes": "500 minutes/month",
+        "payment": "Paid upfront",
+        "kickoff": "Completed — this is the onboarding call"
+    },
+    "notes": "v2 incorporates data from the onboarding call with Pawan. Key confirmations: business hours (Mon-Fri 8:30-5:00), service call fee structure ($115 callout + $98/hr), VIP customer details (G&M Pressure Washing / Shelley K — gas stations), notification email (info@benselectricsolutionsteam.com), phone forwarding setup (Android, forward-on-no-answer).",
+    "version": "v2",
+    "source": "onboarding_transcript",
+    "source_file": "bens-electric-onboarding.txt",
+    "created_at": "2026-03-04T15:55:00.000Z",
+    "updated_at": "2026-03-04T16:00:00.000Z"
+}

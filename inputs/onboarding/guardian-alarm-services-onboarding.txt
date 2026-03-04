@@ -1,0 +1,42 @@
+Clara Rep: Hey Rick! Thanks for joining the onboarding call. Jessica here from Clara Answers. Ready to get Guardian Alarm Services configured?
+
+Client: Hey Jessica, absolutely. Let's do this.
+
+Clara Rep: Great. Let me confirm some details from our demo call. You mentioned business hours are Monday through Friday, 8 AM to 6 PM Central Time. Still correct?
+
+Client: Yes, that's still correct. But I want to add that we're also open on Saturdays from 9 AM to 3 PM. We didn't mention that during the demo but we do Saturday work for residential installations.
+
+Clara Rep: Good catch. And your address — 4521 Commerce Street, Dallas, TX 75226?
+
+Client: That's right.
+
+Clara Rep: Let's get detailed on emergencies. You said alarms going off that can't be disarmed, break-ins, and access control lockouts. Any updates?
+
+Client: Let me refine that. Our emergency definitions are:
+1. Customer's alarm system in active alarm — audible siren that won't stop.
+2. Confirmed or suspected break-in at a monitored location.
+3. Access control failure locking employees out of a building during business hours.
+4. Complete monitoring system failure — meaning we've lost communication with a customer's panel.
+5. Fire alarm activation at a monitored site.
+
+Non-emergencies include: new system quotes, equipment upgrades, adding zones to existing systems, and general questions about billing or contracts.
+
+Clara Rep: Crystal clear. For emergency routing, you mentioned the on-call tech at (214) 555-0891 and backup at (214) 555-0445. Any changes?
+
+Client: Slight change. For alarm emergencies specifically, first try our central monitoring station at (214) 555-0777. They're staffed 24/7. If the monitoring station confirms it needs a tech, they'll dispatch from there. For non-alarm emergencies like access control lockouts, go directly to the on-call tech at (214) 555-0891, then backup at (214) 555-0445.
+
+Clara Rep: So different routing based on the type of emergency — that's important. How long should we wait on each number?
+
+Client: 45 seconds per number. If the call fails after all attempts, tell the caller their issue has been logged and someone will call back within 30 minutes.
+
+Clara Rep: What about ConnectWise — any rules?
+
+Client: For now, don't create anything in ConnectWise automatically. Just capture the information. We want to manually review before anything goes into our system. Maybe in Phase 2 we'll automate that.
+
+Clara Rep: Understood. Any other specific instructions?
+
+Client: Yes. If someone calls and says they're from a property management company, those calls are always priority — treat them like VIP customers even if it's not an emergency. They manage multiple sites with us.
+
+Clara Rep: Great detail. We'll get this configured and have your agent ready for testing by Friday.
+
+Client: Perfect. Thanks Jessica!

@@ -1,0 +1,220 @@
+{
+  "account_id": "trueflow-sprinkler-2ec5b1",
+  "company_name": "TrueFlow Sprinkler Systems",
+  "updated_at": "2026-03-04T16:11:32.389Z",
+  "version_transition": "v1 → v2",
+  "total_changes": 16,
+  "changes": [
+    {
+      "field": "company_name",
+      "type": "modified",
+      "old_value": "TrueFlow Sprinkler",
+      "new_value": "TrueFlow Sprinkler Systems",
+      "description": "Modified: company_name"
+    },
+    {
+      "field": "business_hours.timezone",
+      "type": "modified",
+      "old_value": "Eastern Time",
+      "new_value": "Eastern Time (ET)",
+      "description": "Modified: business_hours.timezone"
+    },
+    {
+      "field": "office_address",
+      "type": "confirmed",
+      "old_value": "",
+      "new_value": "783 Raymond Boulevard",
+      "description": "Confirmed: office_address (was unknown, now set)"
+    },
+    {
+      "field": "services_supported",
+      "type": "modified",
+      "old_value": [
+        "fire_protection",
+        "sprinkler",
+        "inspection",
+        "maintenance"
+      ],
+      "new_value": [
+        "fire_protection",
+        "sprinkler",
+        "plumbing",
+        "inspection"
+      ],
+      "added": [
+        "plumbing"
+      ],
+      "removed": [
+        "maintenance"
+      ],
+      "description": "Modified array: services_supported"
+    },
+    {
+      "field": "emergency_definition",
+      "type": "modified",
+      "old_value": [
+        "Design, installation, inspection, repair, and 24/7 emergency service.",
+        "Last week, a building manager called about water flowing from a broken sprinkler head, and our answering service marked it as \"routine maintenance.",
+        "Clara Rep: How do you define an emergency for TrueFlow?",
+        "If Carlos doesn't answer, try our office emergency line at (973) 555-0100.",
+        "Clara Rep: What about non-emergency after-hours calls?",
+        "[Live demo of Clara handling a sprinkler emergency call]"
+      ],
+      "new_value": [
+        "We don't work weekends except for emergency call-outs.",
+        "Now let's lock down the emergency definitions.",
+        "After Maria, try the office emergency line at (973) 555-0100.",
+        "If all three fail, tell the caller: \"I've notified our emergency team and someone will call you back within 10 minutes.",
+        "Client: Yes — if someone calls about a fire alarm issue, not a sprinkler issue, let them know we do sprinklers only and suggest they call a fire alarm company."
+      ],
+      "added": [
+        "We don't work weekends except for emergency call-outs.",
+        "Now let's lock down the emergency definitions.",
+        "After Maria, try the office emergency line at (973) 555-0100.",
+        "If all three fail, tell the caller: \"I've notified our emergency team and someone will call you back within 10 minutes.",
+        "Client: Yes — if someone calls about a fire alarm issue, not a sprinkler issue, let them know we do sprinklers only and suggest they call a fire alarm company."
+      ],
+      "removed": [
+        "Design, installation, inspection, repair, and 24/7 emergency service.",
+        "Last week, a building manager called about water flowing from a broken sprinkler head, and our answering service marked it as \"routine maintenance.",
+        "Clara Rep: How do you define an emergency for TrueFlow?",
+        "If Carlos doesn't answer, try our office emergency line at (973) 555-0100.",
+        "Clara Rep: What about non-emergency after-hours calls?",
+        "[Live demo of Clara handling a sprinkler emergency call]"
+      ],
+      "description": "Modified array: emergency_definition"
+    },
+    {
+      "field": "emergency_routing_rules.who_to_call",
+      "type": "modified",
+      "old_value": [
+        "(973) 555-0312",
+        "(973) 555-0100"
+      ],
+      "new_value": [
+        "(973) 555-0312",
+        "(973) 555-0488",
+        "(973) 555-0100"
+      ],
+      "added": [
+        "(973) 555-0488"
+      ],
+      "removed": [],
+      "description": "Modified array: emergency_routing_rules.who_to_call"
+    },
+    {
+      "field": "emergency_routing_rules.order",
+      "type": "modified",
+      "old_value": [
+        "1. (973) 555-0312",
+        "2. (973) 555-0100"
+      ],
+      "new_value": [
+        "1. (973) 555-0312",
+        "2. (973) 555-0488",
+        "3. (973) 555-0100"
+      ],
+      "added": [
+        "2. (973) 555-0488",
+        "3. (973) 555-0100"
+      ],
+      "removed": [
+        "2. (973) 555-0100"
+      ],
+      "description": "Modified array: emergency_routing_rules.order"
+    },
+    {
+      "field": "emergency_routing_rules.fallback",
+      "type": "confirmed",
+      "old_value": "",
+      "new_value": "if the transfer fails.",
+      "description": "Confirmed: emergency_routing_rules.fallback (was unknown, now set)"
+    },
+    {
+      "field": "call_transfer_rules.fail_message",
+      "type": "confirmed",
+      "old_value": "",
+      "new_value": "if the transfer fails.",
+      "description": "Confirmed: call_transfer_rules.fail_message (was unknown, now set)"
+    },
+    {
+      "field": "integration_constraints",
+      "type": "modified",
+      "old_value": [],
+      "new_value": [
+        "Client: Hey Tom! We got approval and we're ready to go.",
+        "Client: Same rule as before. Never create sprinkler jobs in ServiceTrade automatically. Everything sprinkler goes through our dispatch. We might eventually set up automatic ticket creation for inspection requests only, but not yet."
+      ],
+      "added": [
+        "Client: Hey Tom! We got approval and we're ready to go.",
+        "Client: Same rule as before. Never create sprinkler jobs in ServiceTrade automatically. Everything sprinkler goes through our dispatch. We might eventually set up automatic ticket creation for inspection requests only, but not yet."
+      ],
+      "removed": [],
+      "description": "Modified array: integration_constraints"
+    },
+    {
+      "field": "booking_rules",
+      "type": "modified",
+      "old_value": [],
+      "new_value": [
+        "Can suggest preferred job dates and times"
+      ],
+      "added": [
+        "Can suggest preferred job dates and times"
+      ],
+      "removed": [],
+      "description": "Modified array: booking_rules"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "type": "modified",
+      "old_value": [
+        "Exact billing/office address not confirmed",
+        "Fallback routing if transfer fails not defined",
+        "Call transfer timeout not specified",
+        "Integration constraints not discussed"
+      ],
+      "new_value": [
+        "Transfer timeout still not specified"
+      ],
+      "added": [
+        "Transfer timeout still not specified"
+      ],
+      "removed": [
+        "Exact billing/office address not confirmed",
+        "Fallback routing if transfer fails not defined",
+        "Call transfer timeout not specified",
+        "Integration constraints not discussed"
+      ],
+      "description": "Modified array: questions_or_unknowns"
+    },
+    {
+      "field": "version",
+      "type": "modified",
+      "old_value": "v1",
+      "new_value": "v2",
+      "description": "Modified: version"
+    },
+    {
+      "field": "source",
+      "type": "modified",
+      "old_value": "demo_call_transcript",
+      "new_value": "onboarding_transcript",
+      "description": "Modified: source"
+    },
+    {
+      "field": "source_file",
+      "type": "modified",
+      "old_value": "trueflow-sprinkler-demo.txt",
+      "new_value": "trueflow-sprinkler-onboarding.txt",
+      "description": "Modified: source_file"
+    },
+    {
+      "field": "updated_at",
+      "type": "modified",
+      "old_value": "2026-03-04T16:11:32.368Z",
+      "new_value": "2026-03-04T16:11:32.388Z",
+      "description": "Modified: updated_at"
+    }
+  ]
+}

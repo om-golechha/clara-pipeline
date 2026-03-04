@@ -1,0 +1,235 @@
+{
+    "name": "Clara Pipeline B — Onboarding to v2 Agent",
+    "nodes": [
+        {
+            "parameters": {},
+            "id": "start-node",
+            "name": "Start",
+            "type": "n8n-nodes-base.manualTrigger",
+            "typeVersion": 1,
+            "position": [
+                240,
+                300
+            ]
+        },
+        {
+            "parameters": {
+                "path": "={{ $json.inputDir || '/path/to/clara-pipeline/inputs/onboarding' }}",
+                "options": {}
+            },
+            "id": "list-onboarding-files",
+            "name": "List Onboarding Transcripts",
+            "type": "n8n-nodes-base.readWriteFile",
+            "typeVersion": 1,
+            "position": [
+                460,
+                300
+            ],
+            "notes": "List all .txt files in the onboarding inputs directory"
+        },
+        {
+            "parameters": {
+                "filePath": "={{ $json.fileName }}",
+                "options": {
+                    "encoding": "utf8"
+                }
+            },
+            "id": "read-transcript",
+            "name": "Read Transcript",
+            "type": "n8n-nodes-base.readWriteFile",
+            "typeVersion": 1,
+            "position": [
+                680,
+                300
+            ],
+            "notes": "Read the full onboarding transcript"
+        },
+        {
+            "parameters": {
+                "functionCode": "// Extract onboarding data using rule-based logic\n// Same extraction engine as Pipeline A\nconst text = $input.item.json.data;\n// ... extraction logic from extract.js\nreturn [{ json: { /* extracted data */ } }];"
+            },
+            "id": "extract-onboarding",
+            "name": "Extract Onboarding Data",
+            "type": "n8n-nodes-base.code",
+            "typeVersion": 2,
+            "position": [
+                900,
+                300
+            ],
+            "notes": "Rule-based extraction for onboarding-specific data"
+        },
+        {
+            "parameters": {
+                "functionCode": "// Match to existing v1 account\nconst extracted = $input.item.json;\n// Load account index, find matching company\n// Load v1 memo\nreturn [{ json: { extracted, v1Memo: { /* loaded v1 data */ } } }];"
+            },
+            "id": "match-account",
+            "name": "Match Existing Account",
+            "type": "n8n-nodes-base.code",
+            "typeVersion": 2,
+            "position": [
+                1120,
+                300
+            ],
+            "notes": "Find and load the v1 account data for merging"
+        },
+        {
+            "parameters": {
+                "functionCode": "// Deep merge v1 + onboarding data\n// Onboarding takes precedence\nconst { extracted, v1Memo } = $input.item.json;\n\n// Merge logic from utils.deepMerge\nconst v2Memo = { ...v1Memo, ...extracted, version: 'v2' };\n\n// Generate diff/changelog\nconst changes = []; // deepDiff(v1Memo, v2Memo)\n\nreturn [{ json: { v1Memo, v2Memo, changes } }];"
+            },
+            "id": "merge-and-diff",
+            "name": "Merge & Generate Diff",
+            "type": "n8n-nodes-base.code",
+            "typeVersion": 2,
+            "position": [
+                1340,
+                300
+            ],
+            "notes": "Merge v1 with onboarding data, generate changelog"
+        },
+        {
+            "parameters": {
+                "functionCode": "// Generate v2 agent spec\nconst { v2Memo } = $input.item.json;\n// Use prompt-generator.js logic\nreturn [{ json: { agentSpec: { /* v2 spec */ }, ...($input.item.json) } }];"
+            },
+            "id": "generate-v2-spec",
+            "name": "Generate v2 Agent Spec",
+            "type": "n8n-nodes-base.code",
+            "typeVersion": 2,
+            "position": [
+                1560,
+                300
+            ],
+            "notes": "Create updated agent spec from v2 memo"
+        },
+        {
+            "parameters": {},
+            "id": "save-v2-memo",
+            "name": "Save v2 Memo",
+            "type": "n8n-nodes-base.readWriteFile",
+            "typeVersion": 1,
+            "position": [
+                1780,
+                150
+            ],
+            "notes": "Save v2 account memo"
+        },
+        {
+            "parameters": {},
+            "id": "save-v2-spec",
+            "name": "Save v2 Agent Spec",
+            "type": "n8n-nodes-base.readWriteFile",
+            "typeVersion": 1,
+            "position": [
+                1780,
+                300
+            ],
+            "notes": "Save v2 agent spec"
+        },
+        {
+            "parameters": {},
+            "id": "save-changelog",
+            "name": "Save Changelog",
+            "type": "n8n-nodes-base.readWriteFile",
+            "typeVersion": 1,
+            "position": [
+                1780,
+                450
+            ],
+            "notes": "Save changelog markdown and JSON"
+        }
+    ],
+    "connections": {
+        "Start": {
+            "main": [
+                [
+                    {
+                        "node": "List Onboarding Transcripts",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "List Onboarding Transcripts": {
+            "main": [
+                [
+                    {
+                        "node": "Read Transcript",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Read Transcript": {
+            "main": [
+                [
+                    {
+                        "node": "Extract Onboarding Data",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Extract Onboarding Data": {
+            "main": [
+                [
+                    {
+                        "node": "Match Existing Account",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Match Existing Account": {
+            "main": [
+                [
+                    {
+                        "node": "Merge & Generate Diff",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Merge & Generate Diff": {
+            "main": [
+                [
+                    {
+                        "node": "Generate v2 Agent Spec",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        },
+        "Generate v2 Agent Spec": {
+            "main": [
+                [
+                    {
+                        "node": "Save v2 Memo",
+                        "type": "main",
+                        "index": 0
+                    },
+                    {
+                        "node": "Save v2 Agent Spec",
+                        "type": "main",
+                        "index": 0
+                    },
+                    {
+                        "node": "Save Changelog",
+                        "type": "main",
+                        "index": 0
+                    }
+                ]
+            ]
+        }
+    },
+    "settings": {
+        "executionOrder": "v1"
+    },
+    "meta": {
+        "instanceId": "clara-pipeline-local"
+    }
+}

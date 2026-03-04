@@ -1,0 +1,74 @@
+{
+  "account_id": "brightspark-electrical-f65626",
+  "company_name": "BrightSpark Electrical",
+  "contact_name": "Steve Kowalski",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "7:00 AM",
+    "end": "5:00 PM",
+    "timezone": "Mountain Standard Time"
+  },
+  "office_address": "",
+  "location": "Phoenix",
+  "services_supported": [
+    "electrical",
+    "renovation",
+    "service_calls"
+  ],
+  "services_not_offered": [],
+  "team_size": "",
+  "emergency_definition": [
+    "We do everything — new construction wiring, panel upgrades, lighting installations, generator installs, troubleshooting, and emergency electrical work.",
+    "Clara Rep: What would you consider an electrical emergency?",
+    "A generator failure during a power outage — especially for businesses that depend on backup power like medical offices.",
+    "Electrical fires or burning smell from panels.",
+    "Clara Rep: And if someone calls after hours with a real emergency, who should Clara try to reach?",
+    "Client: First try our main emergency line, which is (602) 555-0789.",
+    "Clara Rep: And non-emergency after-hours calls?",
+    "[Clara demonstrates handling an emergency power outage call]"
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(602) 555-0789",
+      "(602) 555-0456"
+    ],
+    "order": [
+      "1. (602) 555-0789",
+      "2. (602) 555-0456"
+    ],
+    "fallback": "backup power like medical offices."
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect_info",
+    "details": "non-emergency after-hours calls?\n\nClient: Just collect their name, number, and what they need."
+  },
+  "call_transfer_rules": {
+    "timeouts": "30 seconds",
+    "retries": "",
+    "fail_message": "backup power like medical offices."
+  },
+  "integration_constraints": [],
+  "crm": "Jobber",
+  "after_hours_flow_summary": "after hours — forget about it. We have an on-call electrician but customers just get voicemail and half of them hang up and call a competitor.\n\nClara Rep: That lost revenue adds up fast. after hours with a real emergency, who should Clara try to reach?\n\nClient: First try our main emergency line, which is (602) 555-0789. That rings to whoever is on call. If no answer after 30 seconds, try my cell directly — (602) 555-0456. after-hours calls?\n\nClient: Just collect their name, number, and what they need. We'll call back Monday through Friday.\n\nClara Rep: Any software or systems you use for managing work?\n\nClient: We use Jobber for scheduling and invoicing.",
+  "office_hours_flow_summary": "",
+  "booking_rules": [],
+  "vip_routing": [],
+  "questions_or_unknowns": [
+    "Exact billing/office address not confirmed",
+    "Integration constraints not discussed"
+  ],
+  "notes": "Extracted from demo call transcript. Data is preliminary and may be incomplete. Fields marked in questions_or_unknowns require confirmation during onboarding.",
+  "version": "v1",
+  "source": "demo_call_transcript",
+  "source_file": "brightspark-electrical-demo.txt",
+  "created_at": "2026-03-04T16:11:32.364Z",
+  "updated_at": "2026-03-04T16:11:32.364Z"
+}

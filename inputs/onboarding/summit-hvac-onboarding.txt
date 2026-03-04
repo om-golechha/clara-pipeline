@@ -1,0 +1,52 @@
+Clara Rep: Lisa! Great to see you again. Daniel here from Clara. Ready to configure Summit HVAC?
+
+Client: Hi Daniel! Yes, our owner approved it and we want to get started right away. Winter is coming and we need this before peak season.
+
+Clara Rep: Let's jump right in. You mentioned Monday through Saturday hours — weekdays 7 AM to 6 PM, Saturdays 8 AM to 2 PM, Mountain Time. Colorado observes daylight saving. All correct?
+
+Client: Almost. We actually need to extend our Saturday hours. We're now doing 7 AM to 4 PM on Saturdays because the demand has been insane. Everything else is right — weekdays 7 AM to 6 PM Mountain Time.
+
+Clara Rep: Noted. Saturday's now 7 to 4. What about your office address?
+
+Client: We're at 5150 South Federal Boulevard, Unit 12, Denver, CO 80236.
+
+Clara Rep: Perfect. Emergencies — you had a great list during the demo. Let me read them back: no heat in winter, gas leak or gas smell, AC failure during heat wave with medical conditions, carbon monoxide detector going off near HVAC equipment, and boiler making unusual noises or leaking.
+
+Client: That's mostly right but let me refine it:
+
+Definite emergencies:
+1. No heat when outdoor temperature is below 40°F — life safety issue.
+2. Gas leak or gas smell — always an emergency, always.
+3. Carbon monoxide alarm going off associated with any HVAC equipment.
+4. Boiler leaking or showing dangerous pressure readings.
+5. Complete AC failure in a building with vulnerable occupants — elderly, medical, daycare.
+
+Conditional: AC failure in a normal commercial space during summer heat is urgent but not "drop everything" emergency unless there's a health risk.
+
+NOT emergencies: thermostat not programming correctly, air filter replacements, duct cleaning requests, routine maintenance scheduling.
+
+Clara Rep: That conditional logic is important. For gas leaks specifically, you wanted Clara to also advise calling the gas company and 911?
+
+Client: Absolutely. If the caller mentions gas smell or gas leak, Clara should immediately say: "For your safety, if you smell gas strongly, please leave the building immediately and call 911 and your gas company. I'm going to connect you with our emergency technician right away." That's non-negotiable.
+
+Clara Rep: Safety first. Understood. Routing — on-call tech at (303) 555-0667 and dispatcher at (303) 555-0200. Still good?
+
+Client: Updated slightly. First try our on-call line at (303) 555-0667. Second is our service manager Paul at (303) 555-0178 — he's new. Third is our dispatcher at (303) 555-0200.
+
+Clara Rep: Timeout for each?
+
+Client: 45 seconds each. If all fail, tell the caller: "Our emergency team has been notified and will call you back within 15 minutes. If you smell gas, please remain outside and away from the building."
+
+Clara Rep: Reinforcing the gas safety message even in the fallback. Smart. ServiceTitan — any rules?
+
+Client: Don't create jobs automatically in ServiceTitan. We want to manually triage calls first. Maybe after we're comfortable with Clara for a few weeks, we'll turn that on.
+
+Clara Rep: Any other instructions?
+
+Client: Yes. During October through March — our heating season — treat all "no heat" calls as emergencies regardless of the outdoor temperature. Better safe than sorry. April through September, only treat "no heat" calls as emergencies if the caller mentions elderly or vulnerable people.
+
+Client: Also, if someone calls about a heat pump issue, we handle those too, so make sure Clara knows heat pumps are in our scope.
+
+Clara Rep: Got it. We'll have Summit's agent ready for you next week.
+
+Client: Wonderful. Thanks Daniel!

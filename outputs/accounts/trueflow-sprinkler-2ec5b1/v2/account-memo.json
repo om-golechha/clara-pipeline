@@ -1,0 +1,78 @@
+{
+  "account_id": "trueflow-sprinkler-2ec5b1",
+  "company_name": "TrueFlow Sprinkler Systems",
+  "contact_name": "Jennifer Walsh",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "8:00 AM",
+    "end": "4:30 PM",
+    "timezone": "Eastern Time (ET)"
+  },
+  "office_address": "783 Raymond Boulevard",
+  "location": "Newark, New Jersey",
+  "services_supported": [
+    "fire_protection",
+    "sprinkler",
+    "plumbing",
+    "inspection"
+  ],
+  "services_not_offered": [],
+  "team_size": "",
+  "emergency_definition": [
+    "We don't work weekends except for emergency call-outs.",
+    "Now let's lock down the emergency definitions.",
+    "After Maria, try the office emergency line at (973) 555-0100.",
+    "If all three fail, tell the caller: \"I've notified our emergency team and someone will call you back within 10 minutes.",
+    "Client: Yes — if someone calls about a fire alarm issue, not a sprinkler issue, let them know we do sprinklers only and suggest they call a fire alarm company."
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(973) 555-0312",
+      "(973) 555-0488",
+      "(973) 555-0100"
+    ],
+    "order": [
+      "1. (973) 555-0312",
+      "2. (973) 555-0488",
+      "3. (973) 555-0100"
+    ],
+    "fallback": "if the transfer fails."
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect_info",
+    "details": "non-emergency after-hours calls?\n\nClient: Inspection scheduling, quotes, general inquiries — just take a message with their name, number, company name, and building address."
+  },
+  "call_transfer_rules": {
+    "timeouts": "",
+    "retries": "",
+    "fail_message": "if the transfer fails."
+  },
+  "integration_constraints": [
+    "Client: Hey Tom! We got approval and we're ready to go.",
+    "Client: Same rule as before. Never create sprinkler jobs in ServiceTrade automatically. Everything sprinkler goes through our dispatch. We might eventually set up automatic ticket creation for inspection requests only, but not yet."
+  ],
+  "crm": "ServiceTrade",
+  "after_hours_flow_summary": "After hours, we have a third-party answering service, but they're terrible. They don't understand fire protection terminology. Last week, a building manager called about water flowing from a broken sprinkler head, and our answering service marked it as \"routine maintenance. after hours, who gets the call?\n\nClient: Our on-call supervisor. Right now that's primarily Carlos — he's our senior tech. His cell is (973) 555-0312. after-hours calls?\n\nClient: Inspection scheduling, quotes, general inquiries — just take a message with their name, number, company name, and building address. We'll follow up during business hours.\n\nClara Rep: Do you have any specific instructions about job management?\n\nClient: One really important thing — we use ServiceTrade for all our job management.",
+  "office_hours_flow_summary": "",
+  "booking_rules": [
+    "Can suggest preferred job dates and times"
+  ],
+  "vip_routing": [],
+  "questions_or_unknowns": [
+    "Transfer timeout still not specified"
+  ],
+  "notes": "Updated from onboarding transcript. Onboarding data takes precedence over demo assumptions.",
+  "version": "v2",
+  "source": "onboarding_transcript",
+  "source_file": "trueflow-sprinkler-onboarding.txt",
+  "created_at": "2026-03-04T16:11:32.368Z",
+  "updated_at": "2026-03-04T16:11:32.388Z"
+}

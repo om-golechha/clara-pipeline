@@ -1,0 +1,72 @@
+{
+  "account_id": "summit-hvac-16ef38",
+  "company_name": "Summit HVAC",
+  "contact_name": "Lisa Nakamura",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "start": "7:00 AM",
+    "end": "6:00 PM",
+    "timezone": "Mountain Time"
+  },
+  "office_address": "911 if they smell gas st",
+  "location": "Denver, Colorado",
+  "services_supported": [
+    "hvac",
+    "maintenance"
+  ],
+  "services_not_offered": [],
+  "team_size": "",
+  "emergency_definition": [
+    "What's an emergency for Summit?",
+    "Also, a gas leak or gas smell — that's life safety.",
+    "Carbon monoxide detector going off near HVAC equipment.",
+    "If the call is about a gas leak specifically, we actually want to tell the caller to also call the gas company and 911 if they smell gas strongly.",
+    "For non-emergency after-hours calls?",
+    "Let me show you a quick demo of how Clara would handle a \"no heat\" emergency call in the middle of the night..."
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(303) 555-0667",
+      "(303) 555-0200"
+    ],
+    "order": [
+      "1. (303) 555-0667",
+      "2. (303) 555-0200"
+    ],
+    "fallback": "If they don't answer, try our dispatcher at (303) 555-0200."
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect_info",
+    "details": "non-emergency after-hours calls?\n\nClient: Take a message and we'll get back to them next business day."
+  },
+  "call_transfer_rules": {
+    "timeouts": "",
+    "retries": "",
+    "fail_message": "If they don't answer, try our dispatcher at (303) 555-0200."
+  },
+  "integration_constraints": [],
+  "crm": "ServiceTitan",
+  "after_hours_flow_summary": "after-hours calls, especially in winter. When someone's furnace goes out at 10 PM and it's negative 5 outside, they need help fast. Right now, they call us, get voicemail, and then call someone else. after-hours emergencies, who do you want Clara to contact?\n\nClient: We have a rotating on-call schedule. The on-call tech number is (303) 555-0667. If they don't answer, try our dispatcher at (303) 555-0200. after-hours calls?\n\nClient: Take a message and we'll get back to them next business day. Or next Monday if it's Saturday afternoon.\n\nClara Rep: Any specific software you use?\n\nClient: We're on ServiceTitan for dispatching and invoicing.",
+  "office_hours_flow_summary": "",
+  "booking_rules": [],
+  "vip_routing": [],
+  "questions_or_unknowns": [
+    "Call transfer timeout not specified",
+    "Integration constraints not discussed"
+  ],
+  "notes": "Extracted from demo call transcript. Data is preliminary and may be incomplete. Fields marked in questions_or_unknowns require confirmation during onboarding.",
+  "version": "v1",
+  "source": "demo_call_transcript",
+  "source_file": "summit-hvac-demo.txt",
+  "created_at": "2026-03-04T16:11:32.367Z",
+  "updated_at": "2026-03-04T16:11:32.367Z"
+}

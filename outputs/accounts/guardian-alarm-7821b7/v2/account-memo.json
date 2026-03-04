@@ -1,0 +1,72 @@
+{
+  "account_id": "guardian-alarm-7821b7",
+  "company_name": "Guardian Alarm Services",
+  "contact_name": "Rick Delgado",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "8:00 AM",
+    "end": "6:00 PM",
+    "timezone": "Central Time"
+  },
+  "office_address": "4521 Commerce Street, Dallas, TX 75226",
+  "location": "Dallas",
+  "services_supported": [
+    "fire_protection",
+    "alarm"
+  ],
+  "services_not_offered": [],
+  "team_size": "12 technician",
+  "emergency_definition": [
+    "Fire alarm activation at a monitored site.",
+    "For emergency routing, you mentioned the on-call tech at (214) 555-0891 and backup at (214) 555-0445.",
+    "Clara Rep: So different routing based on the type of emergency — that's important.",
+    "If someone calls and says they're from a property management company, those calls are always priority — treat them like VIP customers even if it's not an emergency."
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(214) 555-0891",
+      "(214) 555-0445",
+      "(214) 555-0777"
+    ],
+    "order": [
+      "1. (214) 555-0891",
+      "2. (214) 555-0445",
+      "3. (214) 555-0777"
+    ],
+    "fallback": "If the call fails after all attempts, tell the caller their issue has been logged and someone will call back within 30 minutes."
+  },
+  "non_emergency_routing_rules": {
+    "action": "",
+    "details": ""
+  },
+  "call_transfer_rules": {
+    "timeouts": "45 seconds",
+    "retries": "",
+    "fail_message": "If the call fails after all attempts, tell the caller their issue has been logged and someone will call back within 30 minutes."
+  },
+  "integration_constraints": [
+    "Client: For now, don't create anything in ConnectWise automatically. Just capture the information. We want to manually review before anything goes into our system. Maybe in Phase 2 we'll automate that."
+  ],
+  "crm": "ConnectWise",
+  "after_hours_flow_summary": "after-hours coverage. We have an on-call rotation but half the time calls go to voicemail and we lose potential customers.\n\nClara Rep: Tell me about your hours of operation. after-hours situations, what constitutes an emergency?\n\nClient: If a customer's alarm system is going off and they can't disarm it — that's an emergency. If there's been a break-in or their access control is locking people out of their building — those are emergencies. Basically, anything where the customer's security is actively compromised. after hours, who should the call go to?\n\nClient: Our after-hours line rings through to the on-call tech. The number is (214) 555-0891. If they don't pick up within about 45 seconds, try our backup guy at (214) 555-0445.",
+  "office_hours_flow_summary": "",
+  "booking_rules": [],
+  "vip_routing": [
+    "priority — treat them like VIP customers even if it's not an emergency."
+  ],
+  "questions_or_unknowns": [],
+  "notes": "Updated from onboarding transcript. Onboarding data takes precedence over demo assumptions.",
+  "version": "v2",
+  "source": "onboarding_transcript",
+  "source_file": "guardian-alarm-services-onboarding.txt",
+  "created_at": "2026-03-04T16:11:32.366Z",
+  "updated_at": "2026-03-04T16:11:32.383Z"
+}

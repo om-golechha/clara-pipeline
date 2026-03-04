@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clara Answers — AI Voice Agent Pipeline Dashboard">
+    <title>Clara Answers — Pipeline Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ── Sidebar ── -->
+    <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <div class="logo-icon">C</div>
+                <div class="logo-text">
+                    <span class="logo-title">Clara Answers</span>
+                    <span class="logo-subtitle">Pipeline Dashboard</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="M21 21l-4.35-4.35" />
+            </svg>
+            <input type="text" id="searchInput" placeholder="Search accounts..." autocomplete="off">
+        </div>
+
+        <div class="sidebar-stats">
+            <div class="stat-chip">
+                <span class="stat-number" id="totalAccounts">0</span>
+                <span class="stat-label">Accounts</span>
+            </div>
+            <div class="stat-chip">
+                <span class="stat-number" id="v2Count">0</span>
+                <span class="stat-label">With v2</span>
+            </div>
+        </div>
+
+        <nav id="accountList" class="account-list">
+            <!-- dynamically populated -->
+        </nav>
+
+        <div class="sidebar-footer">
+            <span>Built with zero-cost automation</span>
+        </div>
+    </aside>
+
+    <!-- ── Main ── -->
+    <main id="mainContent" class="main">
+        <!-- Welcome State -->
+        <div id="welcomeState" class="welcome-state">
+            <div class="welcome-graphic">
+                <div class="pulse-ring"></div>
+                <div class="pulse-ring delay-1"></div>
+                <div class="pulse-ring delay-2"></div>
+                <div class="welcome-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path
+                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                </div>
+            </div>
+            <h1>Clara Answers Pipeline</h1>
+            <p class="welcome-description">Select an account from the sidebar to view its agent configuration, memo, and
+                diff analysis.</p>
+            <div class="welcome-features">
+                <div class="feature">
+                    <div class="feature-icon">📋</div>
+                    <span>Account Memos</span>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🤖</div>
+                    <span>Agent Specs</span>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📝</div>
+                    <span>System Prompts</span>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔀</div>
+                    <span>Diff Viewer</span>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📜</div>
+                    <span>Changelog</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Account Detail -->
+        <div id="detailState" class="detail-state" style="display:none;">
+            <!-- Header -->
+            <header class="detail-header">
+                <div class="detail-header-left">
+                    <h2 id="detailCompanyName" class="detail-company-name"></h2>
+                    <span id="detailAccountId" class="account-id-badge"></span>
+                </div>
+                <div class="detail-header-right">
+                    <div class="version-toggle" id="versionToggle">
+                        <button class="version-btn active" data-version="v1">v1</button>
+                        <button class="version-btn" data-version="v2">v2</button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Overview Cards -->
+            <div id="overviewCards" class="overview-cards"></div>
+
+            <!-- Tabs -->
+            <div class="tabs-bar">
+                <button class="tab active" data-tab="memo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    Memo
+                </button>
+                <button class="tab" data-tab="spec">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                        <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    Agent Spec
+                </button>
+                <button class="tab" data-tab="prompt">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                    System Prompt
+                </button>
+                <button class="tab" data-tab="diff">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                    </svg>
+                    Diff Viewer
+                </button>
+                <button class="tab" data-tab="changelog">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    Changelog
+                </button>
+            </div>
+
+            <!-- Tab Panels -->
+            <div class="tab-panels">
+                <div id="panel-memo" class="tab-panel active"></div>
+                <div id="panel-spec" class="tab-panel"></div>
+                <div id="panel-prompt" class="tab-panel"></div>
+                <div id="panel-diff" class="tab-panel"></div>
+                <div id="panel-changelog" class="tab-panel"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toast -->
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

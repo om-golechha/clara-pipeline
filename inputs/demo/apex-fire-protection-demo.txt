@@ -1,0 +1,47 @@
+Clara Rep: Good afternoon! Thank you for calling Clara Answers. My name is Sarah, and I'm here to help you learn about our AI-powered answering service. Who do I have the pleasure of speaking with today?
+
+Client: Hi Sarah, this is Mike Thompson. I'm the operations manager for Apex Fire Protection.
+
+Clara Rep: Great to meet you, Mike! So tell me a little about Apex Fire Protection. What does your company do?
+
+Client: We're a full-service fire protection company. We handle fire alarm systems, fire sprinkler installation and repair, fire extinguisher servicing, and we do annual inspections for commercial buildings. We've been in business for about 15 years now.
+
+Clara Rep: That's excellent. And what's prompting you to look at an AI answering solution?
+
+Client: Honestly, we're drowning in calls. We have a small office staff — just two people answering phones during the day. But the problem is after hours. We get emergency calls at all hours — sprinkler leaks, fire alarms going off, and our current answering service just takes messages. They don't know how to triage or route anything. So our on-call guy gets woken up for things that could wait until morning.
+
+Clara Rep: That's a really common pain point we hear from fire protection companies. So let me understand — you're open during regular business hours, right? What are those hours?
+
+Client: We're open Monday through Friday, roughly 7:30 AM to 5 PM. We're in the Eastern timezone, based out of Atlanta.
+
+Clara Rep: Got it. And after hours, what happens currently when someone calls?
+
+Client: Right now, they get a basic voicemail or the answering service picks up and takes a message. Then they email or text us, and our on-call technician has to figure out if it's a real emergency. It's inefficient.
+
+Clara Rep: What would you define as a true emergency for Apex?
+
+Client: A fire alarm going off and the system won't reset. A sprinkler head break or a sprinkler leak with water flowing. Basically anything where there's active water damage or a life safety issue. Those need immediate attention.
+
+Clara Rep: And for those real emergencies, who should be contacted?
+
+Client: We have a dispatch phone tree. First try our dispatch manager Dave at (404) 555-0187. If Dave doesn't answer, try the on-call tech — that number rotates weekly but right now it's (404) 555-0234. If neither answers, we need to know about it ASAP through a text message.
+
+Clara Rep: What about non-emergency calls that come in after hours?
+
+Client: If it's not an emergency — like someone wants to schedule an inspection or get a quote — just collect their info and let them know we'll call back the next business day. Simple.
+
+Clara Rep: Makes sense. Do you use any particular software for managing your jobs?
+
+Client: Yeah, we use ServiceTrade. Everything goes through ServiceTrade for job tracking and scheduling.
+
+Clara Rep: Perfect. Now let me show you how Clara would handle one of these after-hours emergency calls...
+
+[Demo continues with Clara showing an example call handling scenario]
+
+Client: That's impressive. I like how it doesn't ask a million questions. Our customers are usually stressed when they call about emergencies.
+
+Clara Rep: Exactly. Clara is designed to be efficient — collect what's needed, route it fast, and keep the caller informed. Would you like to move forward?
+
+Client: Let me talk to my business partner and I'll get back to you this week.
+
+Clara Rep: Sounds great, Mike. I'll send you a summary of what we discussed. Thanks for your time!

@@ -1,0 +1,39 @@
+Clara Rep: Hey there! Thanks for taking the time to chat. I'm Daniel from Clara Answers. Who am I speaking with?
+
+Client: Hi Daniel, I'm Lisa Nakamura. I'm the office manager at Summit HVAC Solutions.
+
+Clara Rep: Nice to meet you, Lisa! What does Summit HVAC do?
+
+Client: We're a full-service HVAC company — heating, cooling, ventilation, air quality. We handle residential and light commercial. Furnace repair, AC installation, duct cleaning, thermostat systems, boiler maintenance — the whole nine yards. We're located in Denver, Colorado.
+
+Clara Rep: What's your current phone situation like?
+
+Client: It's okay during the day — we have two people answering phones. But we struggle with after-hours calls, especially in winter. When someone's furnace goes out at 10 PM and it's negative 5 outside, they need help fast. Right now, they call us, get voicemail, and then call someone else. We're losing jobs.
+
+Clara Rep: Absolutely. Those are time-sensitive situations, especially in Denver winters. What are your regular business hours?
+
+Client: We're open Monday through Saturday. Weekdays it's 7 AM to 6 PM. Saturdays we're open 8 AM to 2 PM. We're in Mountain Time — and yes, Colorado does observe daylight saving time, unlike Arizona.
+
+Clara Rep: Ha, good to clarify! What's an emergency for Summit?
+
+Client: No heat in winter, for sure — that's the biggest one. Also, a gas leak or gas smell — that's life safety. An AC completely failing during a heat wave if someone has medical conditions. Carbon monoxide detector going off near HVAC equipment. And a boiler that's making unusual noises or leaking.
+
+Clara Rep: Those are really clear definitions. For after-hours emergencies, who do you want Clara to contact?
+
+Client: We have a rotating on-call schedule. The on-call tech number is (303) 555-0667. If they don't answer, try our dispatcher at (303) 555-0200. If the call is about a gas leak specifically, we actually want to tell the caller to also call the gas company and 911 if they smell gas strongly.
+
+Clara Rep: That's a great safety protocol. For non-emergency after-hours calls?
+
+Client: Take a message and we'll get back to them next business day. Or next Monday if it's Saturday afternoon.
+
+Clara Rep: Any specific software you use?
+
+Client: We're on ServiceTitan for dispatching and invoicing.
+
+Clara Rep: Great. Let me show you a quick demo of how Clara would handle a "no heat" emergency call in the middle of the night...
+
+[Demo scenario plays out]
+
+Client: I love it. It's so much better than voicemail. I need to talk to our owner but I think we're going to go for it.
+
+Clara Rep: Fantastic, Lisa. We'll be ready whenever you are!

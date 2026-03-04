@@ -1,0 +1,69 @@
+{
+  "account_id": "guardian-alarm-7821b7",
+  "company_name": "Guardian Alarm",
+  "contact_name": "Rick Delgado",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "8:00 AM",
+    "end": "6:00 PM",
+    "timezone": "Central Time"
+  },
+  "office_address": "4521 Commerce Street, Dallas, TX 75226",
+  "location": "Dallas, Texas",
+  "services_supported": [
+    "fire_protection",
+    "alarm"
+  ],
+  "services_not_offered": [],
+  "team_size": "12 technician",
+  "emergency_definition": [
+    "We also do some fire alarm work but that's maybe 20% of our business.",
+    "Clara Rep: For after-hours situations, what constitutes an emergency?",
+    "Client: If a customer's alarm system is going off and they can't disarm it — that's an emergency.",
+    "Clara Rep: And for those urgent situations after hours, who should the call go to?",
+    "Let me show you how Clara handles a typical alarm emergency call..."
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(214) 555-0891",
+      "(214) 555-0445"
+    ],
+    "order": [
+      "1. (214) 555-0891",
+      "2. (214) 555-0445"
+    ],
+    "fallback": "backup guy at (214) 555-0445."
+  },
+  "non_emergency_routing_rules": {
+    "action": "",
+    "details": ""
+  },
+  "call_transfer_rules": {
+    "timeouts": "45 seconds",
+    "retries": "",
+    "fail_message": "backup guy at (214) 555-0445."
+  },
+  "integration_constraints": [],
+  "crm": "ConnectWise",
+  "after_hours_flow_summary": "after-hours coverage. We have an on-call rotation but half the time calls go to voicemail and we lose potential customers.\n\nClara Rep: Tell me about your hours of operation. after-hours situations, what constitutes an emergency?\n\nClient: If a customer's alarm system is going off and they can't disarm it — that's an emergency. If there's been a break-in or their access control is locking people out of their building — those are emergencies. Basically, anything where the customer's security is actively compromised. after hours, who should the call go to?\n\nClient: Our after-hours line rings through to the on-call tech. The number is (214) 555-0891. If they don't pick up within about 45 seconds, try our backup guy at (214) 555-0445.",
+  "office_hours_flow_summary": "",
+  "booking_rules": [],
+  "vip_routing": [],
+  "questions_or_unknowns": [
+    "Integration constraints not discussed"
+  ],
+  "notes": "Extracted from demo call transcript. Data is preliminary and may be incomplete. Fields marked in questions_or_unknowns require confirmation during onboarding.",
+  "version": "v1",
+  "source": "demo_call_transcript",
+  "source_file": "guardian-alarm-services-demo.txt",
+  "created_at": "2026-03-04T16:11:32.366Z",
+  "updated_at": "2026-03-04T16:11:32.366Z"
+}

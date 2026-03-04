@@ -1,0 +1,94 @@
+{
+    "account_id": "bens-electric-001",
+    "company_name": "Ben's Electric Solutions",
+    "contact_name": "Ben Penoyer",
+    "contact_email": "ben@benselectricsolutionsteam.com",
+    "contact_role": "Owner / Sole Proprietor",
+    "business_hours": {
+        "days": [],
+        "start": "",
+        "end": "",
+        "timezone": ""
+    },
+    "office_address": "",
+    "location": "Calgary, Alberta, Canada",
+    "services_supported": [
+        "Service calls and small odd jobs",
+        "Renovations and troubleshooting",
+        "EV charger installations",
+        "Hot tub hookups (electrical side only)",
+        "Panel changes",
+        "Outlet replacements",
+        "Aluminum wiring mitigation",
+        "Tenant improvement (commercial)",
+        "Custom home electrical",
+        "LED lighting"
+    ],
+    "services_not_offered": [
+        "Gemstone lights (explicitly turned down)",
+        "Full hot tub installation (only electrical side)"
+    ],
+    "team_size": "3 journeymen, 2 subcontractors, 1 apprentice position (currently vacant), 1 incoming operations manager (Greg), plus Ben himself. 3 company work vans.",
+    "emergency_definition": [
+        "Not equipped for general emergency services",
+        "Will respond to emergencies for regular property managers and general contractors only",
+        "One property manager who runs gas stations — pump failures require immediate response",
+        "Non-emergency after-hours calls are deferred"
+    ],
+    "emergency_routing_rules": {
+        "who_to_call": [
+            "Ben Penoyer (owner — personally handles after-hours emergencies)"
+        ],
+        "order": [
+            "1. Ben Penoyer (cell — number not captured)"
+        ],
+        "fallback": "If Ben is unreachable, collect caller details and assure urgent callback"
+    },
+    "non_emergency_routing_rules": {
+        "action": "defer",
+        "details": "Collect caller information and follow up next business day"
+    },
+    "call_transfer_rules": {
+        "timeouts": "",
+        "retries": "",
+        "fail_message": "I apologize, Ben is not available right now. Let me take your details and someone will call you back as soon as possible."
+    },
+    "integration_constraints": [
+        "Jobber CRM integration is IN PROGRESS — not currently live with Clara"
+    ],
+    "crm": "Jobber",
+    "after_hours_flow_summary": "Ben is the only person on call after hours. He does NOT provide general emergency dispatch. He will respond to emergencies only for existing property managers and general contractors, specifically one property manager (manages gas stations) where pump failures require immediate attention. For all other after-hours calls, Ben defers them to the next business day.",
+    "office_hours_flow_summary": "Ben is currently the sole person handling incoming calls during business hours. Regular contractors have direct numbers for field team members. New clients, service calls, and general inquiries all go through Ben.",
+    "booking_rules": [
+        "Clara can suggest preferred job dates and times",
+        "Clara cannot confirm actual job appointments (field schedule is managed in Jobber)",
+        "Site visits for estimates may be proposed by Clara"
+    ],
+    "vip_routing": [
+        "One property manager (gas stations) — calls should be patched through immediately for emergencies",
+        "Some preferred contacts should ring Ben directly (to be configured with specific numbers)"
+    ],
+    "questions_or_unknowns": [
+        "Exact business hours (days and times) — never stated in demo call",
+        "Timezone — not explicitly stated (Calgary is Mountain Time, but should be confirmed)",
+        "Ben's direct cell number for emergency transfer — not captured in transcript",
+        "Greg's contact details and future role in call routing — not confirmed",
+        "Exact office/billing address — not confirmed in transcript",
+        "Whether non-emergency after-hours calls should go to voicemail or be collected by Clara",
+        "Specific call transfer timeout duration — not discussed",
+        "Estimated call volume 20-50 calls per week — needs validation"
+    ],
+    "plan_details": {
+        "plan": "$249/month, Starter Plan",
+        "duration": "3 months",
+        "minutes": "500 minutes/month",
+        "payment": "Paid upfront",
+        "kickoff": "Scheduled next day at noon"
+    },
+    "notes": "Extracted from demo call transcript. Ben has been an electrician for 30 years, running his own business for 8 years. The demo call includes a live simulation of a fake 'ABC Company' agent — that section is NOT real client data and was excluded from extraction. Ben's previous experience with a virtual assistant based in Toronto was unsuccessful.",
+    "version": "v1",
+    "source": "demo_call_transcript",
+    "source_file": "bens-electric-demo.txt",
+    "created_at": "2026-03-04T15:55:00.000Z",
+    "updated_at": "2026-03-04T15:55:00.000Z"
+}

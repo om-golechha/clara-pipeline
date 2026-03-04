@@ -1,0 +1,43 @@
+Clara Rep: Good morning! Welcome to the Clara Answers demo. I'm Tom and I'll be walking you through how our AI voice agent can help your business. Who am I speaking with?
+
+Client: Hi Tom, I'm Jennifer Walsh. I'm the general manager at TrueFlow Sprinkler Systems.
+
+Clara Rep: Hi Jennifer! Tell me about TrueFlow.
+
+Client: We specialize exclusively in fire sprinkler systems. Design, installation, inspection, repair, and 24/7 emergency service. We cover the entire tri-state area — New York, New Jersey, and Connecticut. Our main office is in Newark, New Jersey.
+
+Clara Rep: That's a focused niche. What's your current call handling setup?
+
+Client: It's a mess, honestly. During the day we have one receptionist who handles everything — inbound calls, scheduling, dispatching. She's overwhelmed. After hours, we have a third-party answering service, but they're terrible. They don't understand fire protection terminology. Last week, a building manager called about water flowing from a broken sprinkler head, and our answering service marked it as "routine maintenance." It took two hours before our on-call guy found out.
+
+Clara Rep: That's exactly the kind of problem Clara solves. What are your business hours?
+
+Client: Monday through Friday, 8 AM to 4:30 PM Eastern Time. But like I said, we're really 24/7 for emergencies.
+
+Clara Rep: How do you define an emergency for TrueFlow?
+
+Client: Any active water flow from a sprinkler system — that's number one. A system that's been taken out of service and needs to be restored, especially in an occupied building. A fire department connection issue. Or any impairment to a fire sprinkler system in a high-rise or hospital. Those are all emergencies.
+
+Clara Rep: For those emergencies after hours, who gets the call?
+
+Client: Our on-call supervisor. Right now that's primarily Carlos — he's our senior tech. His cell is (973) 555-0312. If Carlos doesn't answer, try our office emergency line at (973) 555-0100.
+
+Clara Rep: What about non-emergency after-hours calls?
+
+Client: Inspection scheduling, quotes, general inquiries — just take a message with their name, number, company name, and building address. We'll follow up during business hours.
+
+Clara Rep: Do you have any specific instructions about job management?
+
+Client: One really important thing — we use ServiceTrade for all our job management. But we specifically never want anyone creating sprinkler jobs directly in ServiceTrade through any automated system. Those need to go through our dispatcher. That's a hard rule.
+
+Clara Rep: Noted. That's a great example of a business rule Clara can enforce. Let me show you a demo...
+
+[Live demo of Clara handling a sprinkler emergency call]
+
+Client: That's really good. I especially like how it gets to the point quickly. Our customers in emergencies don't want to be put through 20 questions.
+
+Clara Rep: Exactly. Clara collects only what's needed to route and dispatch. Ready to move forward?
+
+Client: I need to run it by our owner, but I'm very interested. Let me get back to you.
+
+Clara Rep: Great, thanks Jennifer!

@@ -1,0 +1,79 @@
+{
+  "account_id": "apex-fire-protection-b88c12",
+  "company_name": "Apex Fire Protection",
+  "contact_name": "Mike Thompson",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "7:30 AM",
+    "end": "5:00 PM",
+    "timezone": "Eastern time"
+  },
+  "office_address": "",
+  "location": "",
+  "services_supported": [
+    "fire_protection",
+    "sprinkler",
+    "alarm",
+    "inspection"
+  ],
+  "services_not_offered": [],
+  "team_size": "",
+  "emergency_definition": [
+    "We handle fire alarm systems, fire sprinkler installation and repair, fire extinguisher servicing, and we do annual inspections for commercial buildings.",
+    "We get emergency calls at all hours — sprinkler leaks, fire alarms going off, and our current answering service just takes messages.",
+    "Then they email or text us, and our on-call technician has to figure out if it's a real emergency.",
+    "Clara Rep: What would you define as a true emergency for Apex?",
+    "Basically anything where there's active water damage or a life safety issue.",
+    "Client: A fire alarm going off and the system won't reset.",
+    "A sprinkler head break or a sprinkler leak with water flowing.",
+    "Clara Rep: What about non-emergency calls that come in after hours?",
+    "Client: If it's not an emergency — like someone wants to schedule an inspection or get a quote — just collect their info and let them know we'll call back the next business day.",
+    "Now let me show you how Clara would handle one of these after-hours emergency calls..."
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(404) 555-0187",
+      "(404) 555-0234"
+    ],
+    "order": [
+      "1. (404) 555-0187",
+      "2. (404) 555-0234"
+    ],
+    "fallback": ""
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect_info",
+    "details": "non-emergency calls that come in after hours?\n\nClient: If it's not an emergency — like someone wants to schedule an inspection or get a quote — just collect their info and let them know we'll call back the next business day."
+  },
+  "call_transfer_rules": {
+    "timeouts": "",
+    "retries": "",
+    "fail_message": ""
+  },
+  "integration_constraints": [],
+  "crm": "ServiceTrade",
+  "after_hours_flow_summary": "after hours. We get emergency calls at all hours — sprinkler leaks, fire alarms going off, and our current answering service just takes messages. They don't know how to triage or route anything. after hours, what happens currently when someone calls?\n\nClient: Right now, they get a basic voicemail or the answering service picks up and takes a message. Then they email or text us, and our on-call technician has to figure out if it's a real emergency. It's inefficient. after hours?\n\nClient: If it's not an emergency — like someone wants to schedule an inspection or get a quote — just collect their info and let them know we'll call back the next business day. Simple.\n\nClara Rep: Makes sense. after-hours emergency calls...",
+  "office_hours_flow_summary": "",
+  "booking_rules": [],
+  "vip_routing": [],
+  "questions_or_unknowns": [
+    "Exact billing/office address not confirmed",
+    "Fallback routing if transfer fails not defined",
+    "Call transfer timeout not specified",
+    "Integration constraints not discussed"
+  ],
+  "notes": "Extracted from demo call transcript. Data is preliminary and may be incomplete. Fields marked in questions_or_unknowns require confirmation during onboarding.",
+  "version": "v1",
+  "source": "demo_call_transcript",
+  "source_file": "apex-fire-protection-demo.txt",
+  "created_at": "2026-03-04T16:11:32.353Z",
+  "updated_at": "2026-03-04T16:11:32.353Z"
+}

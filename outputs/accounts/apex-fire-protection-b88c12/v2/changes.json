@@ -1,0 +1,189 @@
+{
+  "account_id": "apex-fire-protection-b88c12",
+  "company_name": "Apex Fire Protection",
+  "updated_at": "2026-03-04T16:11:32.372Z",
+  "version_transition": "v1 → v2",
+  "total_changes": 13,
+  "changes": [
+    {
+      "field": "business_hours.timezone",
+      "type": "modified",
+      "old_value": "Eastern time",
+      "new_value": "Eastern Time (ET)",
+      "description": "Modified: business_hours.timezone"
+    },
+    {
+      "field": "office_address",
+      "type": "confirmed",
+      "old_value": "",
+      "new_value": "2847 Peachtree Industrial Blvd",
+      "description": "Confirmed: office_address (was unknown, now set)"
+    },
+    {
+      "field": "location",
+      "type": "confirmed",
+      "old_value": "",
+      "new_value": "Atlanta",
+      "description": "Confirmed: location (was unknown, now set)"
+    },
+    {
+      "field": "emergency_definition",
+      "type": "modified",
+      "old_value": [
+        "We handle fire alarm systems, fire sprinkler installation and repair, fire extinguisher servicing, and we do annual inspections for commercial buildings.",
+        "We get emergency calls at all hours — sprinkler leaks, fire alarms going off, and our current answering service just takes messages.",
+        "Then they email or text us, and our on-call technician has to figure out if it's a real emergency.",
+        "Clara Rep: What would you define as a true emergency for Apex?",
+        "Basically anything where there's active water damage or a life safety issue.",
+        "Client: A fire alarm going off and the system won't reset.",
+        "A sprinkler head break or a sprinkler leak with water flowing.",
+        "Clara Rep: What about non-emergency calls that come in after hours?",
+        "Client: If it's not an emergency — like someone wants to schedule an inspection or get a quote — just collect their info and let them know we'll call back the next business day.",
+        "Now let me show you how Clara would handle one of these after-hours emergency calls..."
+      ],
+      "new_value": [
+        "We also have a half day on Saturday — 8 AM to 12 PM — for emergency pickups and parts.",
+        "You mentioned sprinkler leaks and fire alarms that won't reset.",
+        "Active sprinkler leak or sprinkler head break with water flowing.",
+        "Fire alarm system in active alarm that cannot be reset.",
+        "Any impairment to a fire protection system in an occupied building — like a sprinkler system down in a hospital.",
+        "Even if someone says it's urgent, extinguisher requests should always be treated as non-emergency.",
+        "For fire alarm and fire extinguisher jobs, those can be created automatically once we get the integration set up.",
+        "Also, if anyone from the fire department calls, that should always be treated as priority, even if it's technically not an emergency."
+      ],
+      "added": [
+        "We also have a half day on Saturday — 8 AM to 12 PM — for emergency pickups and parts.",
+        "You mentioned sprinkler leaks and fire alarms that won't reset.",
+        "Active sprinkler leak or sprinkler head break with water flowing.",
+        "Fire alarm system in active alarm that cannot be reset.",
+        "Any impairment to a fire protection system in an occupied building — like a sprinkler system down in a hospital.",
+        "Even if someone says it's urgent, extinguisher requests should always be treated as non-emergency.",
+        "For fire alarm and fire extinguisher jobs, those can be created automatically once we get the integration set up.",
+        "Also, if anyone from the fire department calls, that should always be treated as priority, even if it's technically not an emergency."
+      ],
+      "removed": [
+        "We handle fire alarm systems, fire sprinkler installation and repair, fire extinguisher servicing, and we do annual inspections for commercial buildings.",
+        "We get emergency calls at all hours — sprinkler leaks, fire alarms going off, and our current answering service just takes messages.",
+        "Then they email or text us, and our on-call technician has to figure out if it's a real emergency.",
+        "Clara Rep: What would you define as a true emergency for Apex?",
+        "Basically anything where there's active water damage or a life safety issue.",
+        "Client: A fire alarm going off and the system won't reset.",
+        "A sprinkler head break or a sprinkler leak with water flowing.",
+        "Clara Rep: What about non-emergency calls that come in after hours?",
+        "Client: If it's not an emergency — like someone wants to schedule an inspection or get a quote — just collect their info and let them know we'll call back the next business day.",
+        "Now let me show you how Clara would handle one of these after-hours emergency calls..."
+      ],
+      "description": "Modified array: emergency_definition"
+    },
+    {
+      "field": "emergency_routing_rules.who_to_call",
+      "type": "modified",
+      "old_value": [
+        "(404) 555-0187",
+        "(404) 555-0234"
+      ],
+      "new_value": [
+        "(404) 555-0187",
+        "(404) 555-0299",
+        "(404) 555-0234"
+      ],
+      "added": [
+        "(404) 555-0299"
+      ],
+      "removed": [],
+      "description": "Modified array: emergency_routing_rules.who_to_call"
+    },
+    {
+      "field": "emergency_routing_rules.order",
+      "type": "modified",
+      "old_value": [
+        "1. (404) 555-0187",
+        "2. (404) 555-0234"
+      ],
+      "new_value": [
+        "1. (404) 555-0187",
+        "2. (404) 555-0299",
+        "3. (404) 555-0234"
+      ],
+      "added": [
+        "2. (404) 555-0299",
+        "3. (404) 555-0234"
+      ],
+      "removed": [
+        "2. (404) 555-0234"
+      ],
+      "description": "Modified array: emergency_routing_rules.order"
+    },
+    {
+      "field": "non_emergency_routing_rules.details",
+      "type": "modified",
+      "old_value": "non-emergency calls that come in after hours?\n\nClient: If it's not an emergency — like someone wants to schedule an inspection or get a quote — just collect their info and let them know we'll call back the next business day.",
+      "new_value": "non-emergency.",
+      "description": "Modified: non_emergency_routing_rules.details"
+    },
+    {
+      "field": "integration_constraints",
+      "type": "modified",
+      "old_value": [],
+      "new_value": [
+        "Client: Yes, very important. Clara should never create sprinkler jobs in ServiceTrade. Sprinkler work always goes through our dispatch team manually. For fire alarm and fire extinguisher jobs, those can be created automatically once we get the integration set up. But for now, just collect the info."
+      ],
+      "added": [
+        "Client: Yes, very important. Clara should never create sprinkler jobs in ServiceTrade. Sprinkler work always goes through our dispatch team manually. For fire alarm and fire extinguisher jobs, those can be created automatically once we get the integration set up. But for now, just collect the info."
+      ],
+      "removed": [],
+      "description": "Modified array: integration_constraints"
+    },
+    {
+      "field": "questions_or_unknowns",
+      "type": "modified",
+      "old_value": [
+        "Exact billing/office address not confirmed",
+        "Fallback routing if transfer fails not defined",
+        "Call transfer timeout not specified",
+        "Integration constraints not discussed"
+      ],
+      "new_value": [
+        "Transfer timeout still not specified"
+      ],
+      "added": [
+        "Transfer timeout still not specified"
+      ],
+      "removed": [
+        "Exact billing/office address not confirmed",
+        "Fallback routing if transfer fails not defined",
+        "Call transfer timeout not specified",
+        "Integration constraints not discussed"
+      ],
+      "description": "Modified array: questions_or_unknowns"
+    },
+    {
+      "field": "version",
+      "type": "modified",
+      "old_value": "v1",
+      "new_value": "v2",
+      "description": "Modified: version"
+    },
+    {
+      "field": "source",
+      "type": "modified",
+      "old_value": "demo_call_transcript",
+      "new_value": "onboarding_transcript",
+      "description": "Modified: source"
+    },
+    {
+      "field": "source_file",
+      "type": "modified",
+      "old_value": "apex-fire-protection-demo.txt",
+      "new_value": "apex-fire-protection-onboarding.txt",
+      "description": "Modified: source_file"
+    },
+    {
+      "field": "updated_at",
+      "type": "modified",
+      "old_value": "2026-03-04T16:11:32.353Z",
+      "new_value": "2026-03-04T16:11:32.370Z",
+      "description": "Modified: updated_at"
+    }
+  ]
+}

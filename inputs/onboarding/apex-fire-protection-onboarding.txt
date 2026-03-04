@@ -1,0 +1,44 @@
+Clara Rep: Hi Mike! Welcome to the onboarding call. This is Sarah again from Clara. Glad you decided to move forward with Clara for Apex Fire Protection.
+
+Client: Hey Sarah! Yeah, we're excited. Ready to get this configured.
+
+Clara Rep: Great. So on the demo we covered the basics, but now I need to nail down the exact details for your agent configuration. Let's start with business hours. You mentioned Monday through Friday, 7:30 AM to 5 PM Eastern. Is that still accurate?
+
+Client: Actually, let me correct that. We adjusted our hours recently. We're now open Monday through Friday, 7:00 AM to 5:30 PM Eastern. We also have a half day on Saturday — 8 AM to 12 PM — for emergency pickups and parts.
+
+Clara Rep: Good to know, that's a change from what we discussed. Let me also confirm your address.
+
+Client: Sure. We're at 2847 Peachtree Industrial Blvd, Suite 110, Atlanta, GA 30341.
+
+Clara Rep: Perfect. Now let's go through emergencies in detail. You mentioned sprinkler leaks and fire alarms that won't reset. Anything else?
+
+Client: Yes, let me be very specific. These are our emergencies:
+1. Active sprinkler leak or sprinkler head break with water flowing.
+2. Fire alarm system in active alarm that cannot be reset.
+3. Fire suppression system discharge — like a clean agent or kitchen hood system going off.
+4. Any impairment to a fire protection system in an occupied building — like a sprinkler system down in a hospital.
+5. Fire department connection issues reported by the fire department.
+
+Clara Rep: That's really clear. What about fire extinguisher calls?
+
+Client: Fire extinguisher calls are NEVER emergencies. Even if someone says it's urgent, extinguisher requests should always be treated as non-emergency. Take a message and we'll handle it during business hours.
+
+Clara Rep: Got it. Now for routing — you mentioned Dave as your dispatch manager at (404) 555-0187. Still the same?
+
+Client: Yes, Dave is still first call. But I want to update the chain. After Dave, try our field supervisor Tony at (404) 555-0299 — he's new. Then the on-call tech at (404) 555-0234. The on-call number stays the same even as the person changes.
+
+Clara Rep: How long should Clara wait before moving to the next person?
+
+Client: Give each number 60 seconds. If nobody picks up after all three, Clara should apologize to the caller, confirm their details, and let them know that our dispatch team has been notified via text and will call back within 15 minutes.
+
+Clara Rep: What about ServiceTrade — any special rules?
+
+Client: Yes, very important. Clara should never create sprinkler jobs in ServiceTrade. Sprinkler work always goes through our dispatch team manually. For fire alarm and fire extinguisher jobs, those can be created automatically once we get the integration set up. But for now, just collect the info.
+
+Clara Rep: Any other integration constraints or special rules?
+
+Client: One more thing — if someone calls about an inspection and they're an existing customer, try to offer them the next available slot. If they're new, just take their info and say we'll call back to schedule. Also, if anyone from the fire department calls, that should always be treated as priority, even if it's technically not an emergency.
+
+Clara Rep: That's all really helpful. Let me summarize what I have and we'll get your agent configured this week.
+
+Client: Sounds great, Sarah. Thanks!

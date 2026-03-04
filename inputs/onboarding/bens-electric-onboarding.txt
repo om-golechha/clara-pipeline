@@ -1,0 +1,1119 @@
+00:00:03 [Speaker 1]
+Just give me a second.
+00:00:06 [Speaker 1]
+We'll let Ben in.
+00:00:11 [Speaker 1]
+Okay.
+00:00:11 [Speaker 1]
+So Naveen's can I change his name to actually, going forward, Naveen, if you can put Clara's display picture, that'll be helpful?
+00:00:20 [Speaker 1]
+Clara port.
+
+00:00:21 [Speaker 1]
+I'm changing your name.
+
+00:00:24 [Speaker 2]
+And Okay.
+00:00:32 [Speaker 2]
+Cool.
+00:00:33 [Speaker 2]
+I'll let him in.
+
+00:00:36 [Speaker 3]
+Yes.
+
+00:00:36 [Speaker 2]
+We're good?
+00:00:37 [Speaker 2]
+Alright.
+00:00:38 [Speaker 2]
+Letting him in in 321.
+00:00:40 [Speaker 2]
+And Ben is in.
+00:00:48 [Speaker 2]
+He's in.
+
+00:00:51 [Speaker 2]
+Hey, Ben.
+00:00:52 [Speaker 2]
+Afternoon.
+00:00:56 [Speaker 2]
+Oh.
+00:00:56 [Speaker 2]
+Oh oh oh, wait.
+00:00:57 [Speaker 2]
+Oh, hey.
+
+00:00:58 [Speaker 2]
+Hi.
+00:00:58 [Speaker 2]
+Good afternoon.
+00:00:59 [Speaker 2]
+Hey, Ben.
+00:01:00 [Speaker 2]
+How are you?
+
+00:01:01 [Speaker 4]
+I'm doing well.
+00:01:02 [Speaker 4]
+How are you?
+
+00:01:03 [Speaker 2]
+Very well.
+00:01:03 [Speaker 2]
+Thank you so much for asking.
+00:01:05 [Speaker 2]
+Very, really excited to kick things off for you.
+00:01:07 [Speaker 2]
+And, Yeah.
+00:01:10 [Speaker 2]
+I mean, how have things been since the last time we spoke?
+
+00:01:14 [Speaker 4]
+Good.
+00:01:14 [Speaker 4]
+Busy.
+
+00:01:15 [Speaker 2]
+Busy.
+00:01:15 [Speaker 2]
+That's good.
+00:01:16 [Speaker 2]
+Busy.
+00:01:16 [Speaker 2]
+Good.
+
+00:01:16 [Speaker 4]
+Scrambling around for sure, so it's it's been fun.
+00:01:21 [Speaker 4]
+Yeah.
+00:01:21 [Speaker 4]
+I just signed the, the DocuSign.
+
+00:01:24 [Speaker 2]
+Oh, okay.
+00:01:24 [Speaker 2]
+And
+
+00:01:24 [Speaker 4]
+it did look like it said, like, a twelve month term, and I think we're talking about three months to start.
+
+00:01:30 [Speaker 2]
+Correct.
+00:01:30 [Speaker 2]
+So what it means there is that after the three months, if you decide to continue, which I'm sure you will, the price will stay the same.
+00:01:38 [Speaker 2]
+So that's what that twelve month term means.
+00:01:42 [Speaker 2]
+So you'll be good.
+
+00:01:43 [Speaker 4]
+Perfect.
+
+00:01:43 [Speaker 2]
+It just helps you with the cost increase.
+00:01:45 [Speaker 2]
+Yeah.
+00:01:46 [Speaker 2]
+So you've signed the DocuSign?
+00:01:47 [Speaker 2]
+Yep.
+00:01:48 [Speaker 2]
+Awesome.
+
+00:01:49 [Speaker 2]
+I think I'll be getting a notification from the billing team, and I think the card that you probably the details that you shared with me, that also might be in process getting executed.
+00:01:56 [Speaker 2]
+So I think we're good.
+00:01:57 [Speaker 2]
+But all that aside, I just wanted to introduce the the new phase that you can probably see on your screen.
+00:02:02 [Speaker 2]
+That's Pavan.
+
+00:02:03 [Speaker 4]
+Hey, Pawan.
+
+00:02:05 [Speaker 3]
+Hey, Ben.
+
+00:02:07 [Speaker 2]
+I wanted to get somebody who, I mean, who understands things in and out.
+00:02:12 [Speaker 2]
+And turns out Pawan's the one who started the whole journey of Clari Answers.
+00:02:16 [Speaker 2]
+So he's somebody who's very deeply knitted into this program, this solution.
+00:02:20 [Speaker 2]
+So he'll match your pace, understand your expectations, and, of course, married and then present to you.
+00:02:27 [Speaker 2]
+So he's gonna be your dedicated point of contact.
+
+00:02:29 [Speaker 2]
+But if in this if any case if at any point there there has to be more people involved, we'll, of course, notify you, and
+
+00:02:34 [Speaker 3]
+then we'll loop other people in
+
+00:02:36 [Speaker 2]
+as well.
+00:02:36 [Speaker 2]
+K.
+
+00:02:37 [Speaker 4]
+Sounds good.
+
+00:02:38 [Speaker 2]
+That said, I'll let Pawan take over, and, yeah, we'll kick things off.
+
+00:02:43 [Speaker 3]
+Yep.
+00:02:44 [Speaker 3]
+Thank you so much, Bharat.
+00:02:46 [Speaker 3]
+And, yeah, Bharat is my hype man.
+00:02:47 [Speaker 3]
+Right?
+00:02:48 [Speaker 3]
+You know, whenever Perfect.
+
+00:02:49 [Speaker 3]
+With all the intro.
+00:02:51 [Speaker 3]
+But yeah.
+00:02:52 [Speaker 3]
+I mean, super excited to get you started, Ben.
+00:02:54 [Speaker 3]
+We got all the context of your business, what you're trying to solve with, you know, the first, solution here that is, you know, AI for answering for your business.
+00:03:04 [Speaker 3]
+Got all the context from Bharat in the way you guys operate today.
+
+00:03:08 [Speaker 3]
+With that information, we have the, you know, base variant of the agent configured.
+00:03:14 [Speaker 3]
+Just one just couple of details, you know, some detail that I wanted to clarify so so that we can complete that configuration and make the agent available for your testing today itself.
+00:03:24 [Speaker 3]
+Right?
+00:03:25 [Speaker 3]
+That'll be the target.
+00:03:26 [Speaker 3]
+The way the process would look like as well is, we'll share the number on which the agent will be available and the dashboard as well so that, you know, you can run some test calls, see how the agent is responding, all that.
+
+00:03:39 [Speaker 3]
+After this call, we'll share that details with you by making those final configuration.
+00:03:44 [Speaker 3]
+And then post that, we can probably set up another call for Friday if you have some time because you get this one day to really test and, you know, run some test calls, see if you'd want anything changed.
+00:03:57 [Speaker 3]
+And then, you know, we could probably, you know, have the agent take live calls this weekend.
+00:04:04 [Speaker 3]
+Right?
+
+00:04:05 [Speaker 2]
+Okay.
+
+00:04:06 [Speaker 3]
+So firstly, to, I mean, get an understanding, we'll divide the conversation into juries and after hours just to get the behavior that we'd want to,
+
+00:04:18 [Speaker 4]
+have Okay.
+
+00:04:19 [Speaker 3]
+For the agent.
+00:04:20 [Speaker 3]
+So for during office hours, when, is it only you who takes all the incoming calls from customers, or is there anyone else as well?
+
+00:04:27 [Speaker 4]
+No.
+00:04:28 [Speaker 4]
+Right now, it's just me.
+00:04:29 [Speaker 4]
+Yeah.
+00:04:30 [Speaker 4]
+So Mhmm.
+00:04:31 [Speaker 4]
+We have we have some steady, like, contractors.
+
+00:04:35 [Speaker 4]
+They have the phone numbers for some of my team so they can talk directly
+
+00:04:39 [Speaker 2]
+Okay.
+
+00:04:39 [Speaker 4]
+For the guys in the field.
+00:04:41 [Speaker 4]
+But, generally, like, what I need this for is the new clients, the small jobs, the service calls, people that call every day that we don't have
+
+00:04:48 [Speaker 2]
+a
+
+00:04:49 [Speaker 4]
+already working relationship with.
+00:04:50 [Speaker 4]
+So
+
+00:04:51 [Speaker 3]
+but,
+
+00:04:51 [Speaker 4]
+anyways, yeah, it's me that takes those calls.
+
+00:04:54 [Speaker 3]
+Okay.
+00:04:54 [Speaker 3]
+Makes sense.
+00:04:55 [Speaker 3]
+And then so when Clara will be set up, the way it'll be set up is your main business line today.
+00:05:02 [Speaker 3]
+By default, the forwarding will be set up from there to Clara.
+00:05:05 [Speaker 3]
+So, you know, we can start off with, so what I understand from Bharat is you only have one number, and that is your personal number.
+
+00:05:12 [Speaker 3]
+That is your business line.
+00:05:14 [Speaker 3]
+I think that is Yeah.
+00:05:15 [Speaker 3]
+Do you, by any chance, happen to have a second number?
+
+00:05:18 [Speaker 4]
+I do.
+00:05:19 [Speaker 4]
+I've got a I was actually thinking about this a while ago.
+00:05:21 [Speaker 4]
+So I actually have another phone with a phone line that I'm gonna use for personal.
+
+00:05:25 [Speaker 3]
+Oh, that's perfect.
+
+00:05:27 [Speaker 4]
+Yeah.
+00:05:27 [Speaker 4]
+I just have to get it going and tell all my contacts my new number.
+
+00:05:31 [Speaker 3]
+Perfect.
+00:05:32 [Speaker 3]
+Yeah.
+00:05:33 [Speaker 3]
+Wait.
+00:05:33 [Speaker 3]
+Is there gonna be mhmm.
+
+00:05:35 [Speaker 4]
+Yeah.
+00:05:35 [Speaker 4]
+I was gonna say, like, can I turn until I get that done, am I able to turn Clara off and on as needed kind of thing?
+00:05:41 [Speaker 4]
+Or Yes.
+
+00:05:42 [Speaker 3]
+Cool.
+00:05:42 [Speaker 3]
+So the way, then we can the way we can set it up is, you know, on your phones, do you use a iOS device, like an Apple device or an Android?
+
+00:05:52 [Speaker 4]
+Android.
+
+00:05:53 [Speaker 3]
+Perfect.
+00:05:53 [Speaker 3]
+That that makes it even easier because you you can really set some, you know, the way we can start off is on your phone, you can set up the call forwarding in a way where if you do not answer the call or if you decline the call, then we can forward the calls to Clara.
+00:06:08 [Speaker 3]
+So in that way in that way, we can start off like that until you have the second number up and running.
+00:06:14 [Speaker 3]
+Once the second number is up, then, you know, we can, be the first point of contact.
+00:06:20 [Speaker 3]
+And then if someone wants to talk to you or you know, then they then we can transfer it to the second number.
+
+00:06:26 [Speaker 4]
+Oh, I was actually gonna ask that today.
+00:06:28 [Speaker 4]
+So Clara can transfer.
+00:06:29 [Speaker 4]
+If somebody really needs to talk to me, Clara can transfer that call.
+
+00:06:32 [Speaker 3]
+Yes.
+00:06:33 [Speaker 3]
+That's where that's where we'll leave that second number.
+00:06:35 [Speaker 3]
+That's why
+
+00:06:37 [Speaker 4]
+Oh, gotcha.
+00:06:38 [Speaker 4]
+Okay.
+
+00:06:38 [Speaker 3]
+Yep.
+00:06:39 [Speaker 3]
+So that is possible.
+00:06:41 [Speaker 3]
+Cool.
+00:06:42 [Speaker 3]
+So when the second number is up and running, probably that is one number that I'll need from you.
+00:06:46 [Speaker 3]
+You can just I'll send my I'll send the details of the agent on the reply to that.
+
+00:06:50 [Speaker 3]
+I'll include these pointers as well so that we can so for office hours, that is one.
+00:06:55 [Speaker 3]
+And then for anyone who's calling to probably schedule an appointment or is inquiring about a a quote.
+00:07:03 [Speaker 3]
+Do you have any minimum, like, a visit fee that you charge if you have to ever give out an estimate?
+
+00:07:11 [Speaker 4]
+Our structure is set up, like, for service calls.
+00:07:14 [Speaker 4]
+We do have a service call fee, which is a $115.
+00:07:18 [Speaker 4]
+That's a call out, which is what gets us to the job site.
+00:07:21 [Speaker 4]
+And then our hourly charge is in half hour increments after that.
+00:07:26 [Speaker 4]
+Okay.
+
+00:07:27 [Speaker 4]
+At the hourly rate of $98 an hour for a residential.
+
+00:07:30 [Speaker 3]
+Oh, okay.
+00:07:30 [Speaker 3]
+Is it 98 or 90?
+00:07:33 [Speaker 3]
+98.
+00:07:34 [Speaker 3]
+Okay.
+00:07:34 [Speaker 3]
+Cool.
+
+00:07:35 [Speaker 3]
+Perfect.
+
+00:07:35 [Speaker 4]
+Per hour, which per half hour is gonna be, of course, 40.
+
+00:07:40 [Speaker 3]
+9.
+00:07:40 [Speaker 3]
+9?
+00:07:41 [Speaker 3]
+Yep.
+00:07:41 [Speaker 3]
+Yeah.
+00:07:42 [Speaker 3]
+Cool.
+
+00:07:43 [Speaker 3]
+And then for the initial 115, so for that, do you have a like, does that cover for the first one or two hours or anything like that?
+
+00:07:51 [Speaker 4]
+Well, that's just the call out.
+
+00:07:53 [Speaker 3]
+Okay.
+00:07:54 [Speaker 3]
+And then Yeah.
+00:07:56 [Speaker 3]
+Okay.
+00:07:56 [Speaker 3]
+So
+
+00:07:58 [Speaker 4]
+So, basically, it's a $150 for the first half hour or 100 and
+
+00:08:03 [Speaker 3]
+Oh, okay.
+00:08:03 [Speaker 3]
+Yeah.
+00:08:03 [Speaker 3]
+That's what it okay.
+00:08:04 [Speaker 3]
+For the first first half hour, it's the initial call out fee and then every half hour increments from there.
+00:08:09 [Speaker 3]
+Perfect.
+
+00:08:09 [Speaker 3]
+Makes sense.
+00:08:10 [Speaker 3]
+So and, do you want Clara to mention that on the call, or shall we start off with not mentioning and you want to take that call subjectively based on because some calls we might Most of them
+
+00:08:24 [Speaker 4]
+I've definitely learned that people need to know about that before we before we book the job.
+00:08:29 [Speaker 4]
+Yeah.
+00:08:30 [Speaker 4]
+So when people ask, I do want Clara to be able to mention that.
+00:08:34 [Speaker 4]
+Okay.
+
+00:08:36 [Speaker 3]
+Only if they want to clarify, we'll mention, but we'll not make it a point to mention or every call.
+
+00:08:40 [Speaker 4]
+I think so.
+00:08:41 [Speaker 4]
+Yeah.
+00:08:41 [Speaker 4]
+I I mean, I guess Clara is actually speaks better than I do.
+00:08:44 [Speaker 4]
+Sorry.
+00:08:44 [Speaker 4]
+I'm trying to mute
+
+00:08:46 [Speaker 2]
+my phone right now.
+00:08:47 [Speaker 2]
+I've got a whole bunch of notifications coming in here.
+
+00:08:52 [Speaker 4]
+I I double booked myself.
+00:08:53 [Speaker 4]
+I actually have
+
+00:08:54 [Speaker 2]
+a flat tire, and I've got a mobile tire repair guy right now.
+
+00:08:59 [Speaker 4]
+Excuse me one quick second.
+00:09:00 [Speaker 4]
+He's just outside my door.
+00:09:02 [Speaker 4]
+Sorry, guys.
+
+00:09:03 [Speaker 3]
+Yes.
+00:09:03 [Speaker 3]
+Yes.
+00:09:03 [Speaker 3]
+No problem.
+
+00:09:50 [Speaker 2]
+Sorry, guys.
+00:09:50 [Speaker 2]
+I just gotta pay this guy.
+00:09:53 [Speaker 2]
+Give it back.
+
+00:09:53 [Speaker 3]
+No problem.
+
+00:12:06 [Speaker 2]
+Oh, so sorry, guys.
+00:12:08 [Speaker 2]
+Sorry.
+00:12:08 [Speaker 2]
+Sorry.
+00:12:09 [Speaker 2]
+Sorry.
+
+00:12:09 [Speaker 3]
+No problem.
+
+00:12:12 [Speaker 4]
+Cool.
+00:12:14 [Speaker 4]
+Yeah.
+00:12:14 [Speaker 4]
+Yeah.
+00:12:14 [Speaker 4]
+You're doing that.
+00:12:15 [Speaker 4]
+Sorry.
+
+00:12:15 [Speaker 4]
+Pavan.
+
+00:12:16 [Speaker 3]
+No problem.
+
+00:12:16 [Speaker 4]
+No problem
+
+00:12:18 [Speaker 3]
+at all.
+00:12:18 [Speaker 3]
+So we're we're talking about, service call fee, and we'll only include you know, we'll not make it a point to mention it on all call, but, you know, we'll have
+
+00:12:29 [Speaker 4]
+Yeah.
+00:12:29 [Speaker 4]
+When We'll have
+
+00:12:30 [Speaker 3]
+that information the books.
+00:12:31 [Speaker 3]
+And when people, yeah, when people ask for if there is a minimum fee or anything on that feature.
+00:12:36 [Speaker 3]
+Right?
+00:12:37 [Speaker 3]
+Cool.
+00:12:38 [Speaker 3]
+And then for everything else, yeah, I think everything else is clear from the website already.
+
+00:12:44 [Speaker 3]
+So we'll start off there, but, you know, we can as the calls come in, you know, we can make changes.
+00:12:49 [Speaker 3]
+It's not, like, very legit in that way.
+00:12:51 [Speaker 3]
+So if you'd want to include some policies or, you know, if you'd want a specific type of calls handled a little differently, all of that we can, you know, take it up when as and when they pop up.
+00:13:03 [Speaker 3]
+Okay.
+00:13:04 [Speaker 3]
+So that was one.
+
+00:13:04 [Speaker 3]
+The other one is, so we can send out a notification whenever there's a new call.
+00:13:09 [Speaker 3]
+So do you have a preferred email address and a phone number so so that we can have the email and then the SMS sent out?
+
+00:13:17 [Speaker 4]
+Yeah.
+00:13:18 [Speaker 4]
+Which is probably the best one, info@ben'selectricsolutionsteam.com.
+
+00:13:25 [Speaker 3]
+Okay.
+00:13:25 [Speaker 3]
+So just so that I don't get the spelling wrong here, will it be possible to drop that in the chat?
+
+00:13:31 [Speaker 4]
+Yeah.
+
+00:13:31 [Speaker 3]
+Sure.
+
+00:13:32 [Speaker 4]
+It's basically the same as, if you have
+
+00:13:34 [Speaker 2]
+my email address, it's the same, which is
+
+00:13:35 [Speaker 3]
+the same info.
+
+00:13:37 [Speaker 4]
+Info instead of Ben.
+00:13:38 [Speaker 4]
+Yeah.
+00:13:39 [Speaker 4]
+But I will write it down for you.
+
+00:13:42 [Speaker 3]
+Yep.
+00:13:43 [Speaker 3]
+I'll get that from there.
+00:13:47 [Speaker 3]
+Cool.
+00:13:47 [Speaker 3]
+And then the number on which you'd main line that you're using, we'll use the same number to send the SMS.
+
+00:13:55 [Speaker 4]
+The same number to send which?
+00:13:56 [Speaker 4]
+Sorry.
+
+00:13:57 [Speaker 3]
+So we'll send the post call.
+00:13:58 [Speaker 3]
+Like, whenever there is a new call from the customer, you'll get an SMS as well saying, hey.
+
+00:14:02 [Speaker 4]
+Oh, yeah.
+00:14:03 [Speaker 4]
+Yeah.
+00:14:03 [Speaker 4]
+Actually, I was gonna ask about that too.
+00:14:05 [Speaker 4]
+If it affects text messages or not, but probably not.
+00:14:08 [Speaker 4]
+Oh,
+
+00:14:08 [Speaker 3]
+okay.
+00:14:09 [Speaker 3]
+Okay.
+00:14:10 [Speaker 3]
+So we'll have both the email and text message set up on that number.
+
+00:14:14 [Speaker 4]
+Okay.
+00:14:14 [Speaker 4]
+Perfect.
+00:14:15 [Speaker 4]
+So And so, yeah, if people are text messaging me on this phone, that's not gonna get into I'll I'll get those text messages right away.
+
+00:14:24 [Speaker 3]
+So your phone your phone the main line, it'll be working fine on like, only the incoming calls are getting forwarded to Robert, everything.
+00:14:33 [Speaker 3]
+The call you can make outbound calls using your number.
+00:14:35 [Speaker 3]
+You can text back and forth.
+00:14:37 [Speaker 3]
+All of that is still, you know, pretty much the same.
+00:14:41 [Speaker 3]
+Perfect.
+
+00:14:41 [Speaker 3]
+Exactly.
+00:14:42 [Speaker 3]
+Okay.
+00:14:42 [Speaker 3]
+So that is with the officers.
+00:14:47 [Speaker 3]
+But coming to after hours, Ben, do you do any kind of dispatch for after hours?
+
+00:14:54 [Speaker 4]
+No.
+00:14:55 [Speaker 4]
+We don't do, emergency calls.
+
+00:14:58 [Speaker 2]
+Okay.
+
+00:14:59 [Speaker 4]
+Except for, you know, our existing builders.
+00:15:02 [Speaker 4]
+And, I've got one, Jer, that sometimes they've got some they've got gas stations that are running twenty four seven.
+00:15:10 [Speaker 4]
+So short answer is no, but yes for one particular company.
+
+00:15:15 [Speaker 3]
+Okay.
+00:15:16 [Speaker 3]
+So if you have that one particular company, if you can help me with the details of that company, what we can do is, you know, if a call if someone from that property calls for an emergency after hours, then, you know, we can patch it through to
+
+00:15:33 [Speaker 4]
+Oh, okay.
+00:15:33 [Speaker 4]
+So you can actually select one that's allowed to get patched through.
+
+00:15:37 [Speaker 3]
+Yeah.
+00:15:37 [Speaker 3]
+But it's more yeah.
+00:15:38 [Speaker 3]
+We can use that number or even if you give me the context of the property because you don't know who will be calling from that property.
+00:15:44 [Speaker 3]
+Right?
+00:15:45 [Speaker 3]
+So you can just That's true.
+
+00:15:46 [Speaker 3]
+Yeah.
+00:15:46 [Speaker 3]
+If you can just give me the details of, yes, the customer name, address.
+00:15:52 [Speaker 3]
+If you have that handy, you can drop that in the chat.
+00:15:54 [Speaker 3]
+Yeah.
+00:15:54 [Speaker 3]
+But even if Okay.
+
+00:15:55 [Speaker 3]
+Yep.
+00:15:56 [Speaker 3]
+So just the details, customer name, property name, their address Yeah.
+00:16:01 [Speaker 3]
+Primary contact.
+
+00:16:03 [Speaker 2]
+So right here in my phone.
+
+00:16:04 [Speaker 4]
+Give me one moment.
+
+00:16:06 [Speaker 2]
+Yep.
+00:16:07 [Speaker 2]
+So
+
+00:16:09 [Speaker 4]
+Shelley k.
+00:16:19 [Speaker 4]
+So I'll put it in the chat.
+00:16:23 [Speaker 4]
+It's weird.
+00:16:24 [Speaker 4]
+It's a property manager, but they also do a lot of, pressure washing and landscaping.
+00:16:28 [Speaker 4]
+So the company is actually called, g and m pressure washing, but they're property management.
+
+00:16:35 [Speaker 3]
+I think they can use Klara as well.
+
+00:16:39 [Speaker 4]
+Yeah.
+00:16:40 [Speaker 4]
+They probably could.
+00:17:08 [Speaker 4]
+Did you say you need their email?
+
+00:17:11 [Speaker 3]
+Yeah.
+00:17:12 [Speaker 3]
+I mean, any any information that you already have so that when they call, you know, we'd if they mention, hey.
+00:17:18 [Speaker 3]
+I'm Shelley, you know, or this is the number, or even if someone else is calling as well and they say, hey.
+00:17:24 [Speaker 3]
+This is from
+
+00:17:26 [Speaker 4]
+Okay.
+00:17:27 [Speaker 4]
+From g and n pressure wash?
+
+00:17:28 [Speaker 3]
+Yep.
+
+00:17:31 [Speaker 4]
+Yeah.
+00:17:31 [Speaker 4]
+They okay.
+00:17:33 [Speaker 4]
+How is this?
+00:17:35 [Speaker 4]
+See if I can coffee it here.
+
+00:17:41 [Speaker 3]
+With G and M, just one question there, Ben.
+00:17:45 [Speaker 3]
+So G and M is the property management company, but Yes.
+00:17:50 [Speaker 3]
+The property okay.
+00:17:54 [Speaker 3]
+Is it a specific property under them for which they would call for emergencies, or is it their facility itself?
+
+00:18:00 [Speaker 4]
+No.
+00:18:01 [Speaker 4]
+It's properties that they manage.
+00:18:02 [Speaker 4]
+So it's, it's gas stations.
+00:18:06 [Speaker 4]
+So we do we do work for them.
+00:18:07 [Speaker 4]
+They they manage, Chevron, Chevron and SOS.
+
+00:18:12 [Speaker 3]
+Okay.
+00:18:13 [Speaker 3]
+So when they call, do they I think they'll be giving you the gas station details.
+00:18:18 [Speaker 3]
+Right?
+
+00:18:20 [Speaker 4]
+Yes.
+00:18:20 [Speaker 4]
+Yeah.
+00:18:20 [Speaker 4]
+She'll she'll normally, jeez.
+00:18:24 [Speaker 4]
+I've had a couple couple calls in the middle
+
+00:18:26 [Speaker 2]
+of the night, and, she'll usually message me or, yeah, she'll tell me the details, and she'll send
+
+00:18:32 [Speaker 4]
+me a text message as well.
+00:18:33 [Speaker 4]
+So she generally will give all of that information.
+
+00:18:37 [Speaker 3]
+Okay.
+
+00:18:38 [Speaker 4]
+Because, yeah, there's several there's several properties about 20 gas stations, you know, around the city, Deb.
+
+00:18:44 [Speaker 3]
+Yep.
+00:18:45 [Speaker 3]
+You probably have to just let her know, hey.
+00:18:48 [Speaker 3]
+I'm trying this, you know, new answering service out.
+00:18:50 [Speaker 3]
+So you can just call in and drop all the context, and I'll
+
+00:18:55 [Speaker 4]
+Sure.
+
+00:18:56 [Speaker 3]
+I'll I'll be there.
+00:18:57 [Speaker 3]
+The call will be patched through right to me.
+
+00:19:00 [Speaker 2]
+Okay.
+00:19:00 [Speaker 2]
+Perfect.
+
+00:19:03 [Speaker 3]
+Cool.
+00:19:04 [Speaker 3]
+So that covers the after hours as well because there's only one property or, you know, one customer.
+
+00:19:08 [Speaker 4]
+There's there's really only the one customer.
+
+00:19:11 [Speaker 3]
+Yeah.
+00:19:11 [Speaker 3]
+For for everyone else, we'll just have it as, you know, we'll get to the next business day.
+00:19:17 [Speaker 3]
+And then Yeah.
+00:19:18 [Speaker 3]
+The working hours are Monday to Friday.
+00:19:20 [Speaker 3]
+Shall we take directly from the website?
+
+00:19:22 [Speaker 3]
+I think it's Monday to Friday.
+00:19:25 [Speaker 3]
+And then Yeah.
+
+00:19:25 [Speaker 4]
+Monday to Friday, I think what the website says is eight to 04:30.
+
+00:19:30 [Speaker 3]
+Yeah.
+
+00:19:30 [Speaker 4]
+Basically, pretty much 08:30 to five is kinda what we work.
+00:19:34 [Speaker 4]
+But yeah.
+
+00:19:35 [Speaker 3]
+Okay.
+00:19:35 [Speaker 3]
+Perfect.
+00:19:36 [Speaker 3]
+We'll use that information.
+00:19:37 [Speaker 3]
+Again, like I said, we're starting there, but if we if you want to make any changes, we can always take that.
+00:19:42 [Speaker 3]
+Okay.
+
+00:19:43 [Speaker 3]
+But, yeah, that was pretty much it.
+00:19:46 [Speaker 3]
+Like, much all the information that I needed because the rest of the information, we're already using your website, to have the agent trained on it.
+00:19:55 [Speaker 3]
+So there's no problems there.
+00:19:57 [Speaker 3]
+But, yeah, this should already help us complete the configuration and send the details over to you.
+00:20:02 [Speaker 3]
+This is all the so I'll send a link to the dashboard where you can see all the calls and then the number.
+
+00:20:09 [Speaker 3]
+I'm purposely not sharing the screen to show you the dashboard around, but I know I'd want you to just log in, try try your hand at the dashboard, and then when we probably, we can schedule a time on Friday, and then that's when you'd already have made some test calls.
+00:20:27 [Speaker 3]
+All of them would be on the dash I can just walk you through then how you can actually put the bash put the dashboard to the best use.
+
+00:20:36 [Speaker 2]
+Terrific.
+
+00:20:37 [Speaker 3]
+Cool.
+00:20:39 [Speaker 3]
+So for Friday, do you have a time in mind when where we can connect again?
+
+00:20:46 [Speaker 4]
+Let me just make sure in my schedule, I've got nothing
+
+00:20:50 [Speaker 2]
+else going on on Friday.
+00:20:52 [Speaker 2]
+Same
+
+00:20:52 [Speaker 3]
+time works if same time works, we can have it in the same time as well.
+
+00:20:57 [Speaker 4]
+I did.
+00:20:59 [Speaker 4]
+Oh, I think, where is that?
+
+00:21:03 [Speaker 2]
+I think I've got something on Friday.
+00:21:05 [Speaker 2]
+Hang on a moment.
+
+00:21:09 [Speaker 4]
+Where is that?
+00:21:41 [Speaker 4]
+Yeah.
+00:21:41 [Speaker 4]
+Noon's not gonna be good.
+00:21:42 [Speaker 4]
+Okay.
+00:21:43 [Speaker 4]
+So I've got a meeting already, a lunch meeting from noon till one on Friday.
+
+00:21:47 [Speaker 4]
+So, how much time do you think we need for the meeting on Friday?
+
+00:21:52 [Speaker 3]
+Less than half an hour.
+00:21:54 [Speaker 3]
+Less than half an hour?
+00:21:54 [Speaker 3]
+Okay.
+00:21:55 [Speaker 3]
+Probably fifteen, twenty minutes.
+00:21:57 [Speaker 3]
+So what we'll essentially be doing is you would, after receiving the details today, you just you will try making some tests and then see how the email is coming through, how the SMS is coming through, how the details pop up on the dashboard.
+
+00:22:10 [Speaker 3]
+On Friday when we meet, it's more of if you observe something that needs changes, that's that's something that we will address on the call, and then I'll just walk you around, the dashboard to probably show you some, nice features that are helpful.
+
+00:22:26 [Speaker 4]
+Yeah.
+00:22:27 [Speaker 4]
+Yeah.
+00:22:27 [Speaker 4]
+Okay.
+00:22:27 [Speaker 4]
+Let's do it in the afternoon.
+00:22:28 [Speaker 4]
+I think that'd be a little better if you've got some time around 02:00.
+
+00:22:33 [Speaker 3]
+Okay.
+00:22:33 [Speaker 3]
+That's fine.
+00:22:34 [Speaker 3]
+We can stay the clock, on Friday.
+00:22:37 [Speaker 3]
+And then Perfect.
+00:22:38 [Speaker 3]
+Ideally so once after we meet on Friday, we can, you know, have the setting already we can follow the main line.
+
+00:22:48 [Speaker 3]
+We can have the because that's how it works.
+00:22:50 [Speaker 3]
+Right?
+00:22:50 [Speaker 3]
+Once you put it in front of the customer, you'll you'll see how, you know, they're receiving it, and you'll already see a lot of time given back to yourself with
+
+00:23:00 [Speaker 4]
+not having
+
+00:23:00 [Speaker 3]
+to bother all those time calls.
+00:23:02 [Speaker 3]
+And
+
+00:23:03 [Speaker 4]
+Yeah.
+00:23:04 [Speaker 4]
+So at, okay.
+00:23:05 [Speaker 4]
+So once we go live, then it's gonna answer the calls.
+00:23:08 [Speaker 4]
+Oh, we can configure it.
+00:23:10 [Speaker 4]
+So it answers the calls if I don't.
+
+00:23:12 [Speaker 4]
+Right?
+
+00:23:13 [Speaker 3]
+Yeah.
+00:23:13 [Speaker 3]
+So that's a setting that we can just be do you think, the second number will be up by Friday then?
+00:23:20 [Speaker 3]
+Would you do you think that's a possibility?
+00:23:22 [Speaker 3]
+Yeah.
+00:23:22 [Speaker 3]
+That'll be ideal where we can set it up in a way where we could forward all the calls from mainline onto Para.
+
+00:23:29 [Speaker 3]
+And then from there, if someone wants to talk to, you know, you or someone they're like, no.
+00:23:34 [Speaker 3]
+I I want to talk to someone because you you would have that, you you know, percentage of customers who will be like, I don't want to go through this.
+00:23:41 [Speaker 3]
+Just put me through.
+00:23:42 [Speaker 3]
+And so we don't want we don't want to, you know, create a lot of friction there so we can dispatch them through.
+00:23:48 [Speaker 3]
+But, you know, we'll just get a quick purpose of, you know, why they're calling.
+
+00:23:53 [Speaker 3]
+And then Okay.
+00:23:55 [Speaker 3]
+So in the initial few days, there'll be that calibration where, you know, all the along with all the spam call you know, one or two spam calls might be going through, you know, the sales calls that are coming in.
+00:24:10 [Speaker 3]
+Right.
+00:24:10 [Speaker 3]
+We will it'll probably be the edge cases here and there where someone told something a little differently, and then they they told it's a relative of yours, and then they got through, to to make a sales call.
+00:24:22 [Speaker 3]
+Right?
+
+00:24:23 [Speaker 3]
+So we'll try we'll try to have all of that minimized.
+00:24:27 [Speaker 3]
+We'll start off with, you know, keeping the door relatively closed.
+00:24:32 [Speaker 3]
+We'll k.
+00:24:33 [Speaker 3]
+Shut the door, you know, as we go.
+
+00:24:36 [Speaker 4]
+Yeah.
+00:24:37 [Speaker 4]
+Sounds good.
+
+00:24:38 [Speaker 3]
+Cool then.
+
+00:24:39 [Speaker 2]
+We'll have the testing pieces taken care of in the and should everything go well, we can, get things up and running for you.
+
+00:24:46 [Speaker 4]
+That'd be great.
+00:24:48 [Speaker 4]
+I like it.
+00:24:48 [Speaker 4]
+Cool then.
+
+00:24:49 [Speaker 3]
+Cool then.
+00:24:49 [Speaker 3]
+Yeah.
+00:24:50 [Speaker 3]
+Just watch out for my email there, when I'll drop, the details of the agent, the number, which you can direct to talk to the agent.
+00:24:57 [Speaker 3]
+Nothing is live yet, so you can directly call that number, have a conversation, see how the agent responds, and Okay.
+00:25:02 [Speaker 3]
+You'll see the post call workflow in that way as well.
+
+00:25:06 [Speaker 3]
+Yeah.
+00:25:07 [Speaker 3]
+Fantastic.
+00:25:08 [Speaker 3]
+So that was all I had from my side.
+00:25:10 [Speaker 3]
+Thank you so much for your time, Ben.
+00:25:12 [Speaker 3]
+But, yeah, over
+
+00:25:14 [Speaker 2]
+Yeah.
+00:25:15 [Speaker 2]
+Awesome.
+
+00:25:15 [Speaker 3]
+Go go, Alex.
+00:25:17 [Speaker 3]
+I'll just I'll see you, Ben.
+00:25:18 [Speaker 3]
+Just watch out maybe watch out for my email.
+
+00:25:20 [Speaker 2]
+Thank you very much.
+
+00:25:21 [Speaker 3]
+Yeah.
+00:25:21 [Speaker 3]
+Thanks.

@@ -1,0 +1,75 @@
+{
+  "account_id": "trueflow-sprinkler-2ec5b1",
+  "company_name": "TrueFlow Sprinkler",
+  "contact_name": "Jennifer Walsh",
+  "contact_email": "",
+  "contact_role": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "8:00 AM",
+    "end": "4:30 PM",
+    "timezone": "Eastern Time"
+  },
+  "office_address": "",
+  "location": "Newark, New Jersey",
+  "services_supported": [
+    "fire_protection",
+    "sprinkler",
+    "inspection",
+    "maintenance"
+  ],
+  "services_not_offered": [],
+  "team_size": "",
+  "emergency_definition": [
+    "Design, installation, inspection, repair, and 24/7 emergency service.",
+    "Last week, a building manager called about water flowing from a broken sprinkler head, and our answering service marked it as \"routine maintenance.",
+    "Clara Rep: How do you define an emergency for TrueFlow?",
+    "If Carlos doesn't answer, try our office emergency line at (973) 555-0100.",
+    "Clara Rep: What about non-emergency after-hours calls?",
+    "[Live demo of Clara handling a sprinkler emergency call]"
+  ],
+  "emergency_routing_rules": {
+    "who_to_call": [
+      "(973) 555-0312",
+      "(973) 555-0100"
+    ],
+    "order": [
+      "1. (973) 555-0312",
+      "2. (973) 555-0100"
+    ],
+    "fallback": ""
+  },
+  "non_emergency_routing_rules": {
+    "action": "collect_info",
+    "details": "non-emergency after-hours calls?\n\nClient: Inspection scheduling, quotes, general inquiries — just take a message with their name, number, company name, and building address."
+  },
+  "call_transfer_rules": {
+    "timeouts": "",
+    "retries": "",
+    "fail_message": ""
+  },
+  "integration_constraints": [],
+  "crm": "ServiceTrade",
+  "after_hours_flow_summary": "After hours, we have a third-party answering service, but they're terrible. They don't understand fire protection terminology. Last week, a building manager called about water flowing from a broken sprinkler head, and our answering service marked it as \"routine maintenance. after hours, who gets the call?\n\nClient: Our on-call supervisor. Right now that's primarily Carlos — he's our senior tech. His cell is (973) 555-0312. after-hours calls?\n\nClient: Inspection scheduling, quotes, general inquiries — just take a message with their name, number, company name, and building address. We'll follow up during business hours.\n\nClara Rep: Do you have any specific instructions about job management?\n\nClient: One really important thing — we use ServiceTrade for all our job management.",
+  "office_hours_flow_summary": "",
+  "booking_rules": [],
+  "vip_routing": [],
+  "questions_or_unknowns": [
+    "Exact billing/office address not confirmed",
+    "Fallback routing if transfer fails not defined",
+    "Call transfer timeout not specified",
+    "Integration constraints not discussed"
+  ],
+  "notes": "Extracted from demo call transcript. Data is preliminary and may be incomplete. Fields marked in questions_or_unknowns require confirmation during onboarding.",
+  "version": "v1",
+  "source": "demo_call_transcript",
+  "source_file": "trueflow-sprinkler-demo.txt",
+  "created_at": "2026-03-04T16:11:32.368Z",
+  "updated_at": "2026-03-04T16:11:32.368Z"
+}

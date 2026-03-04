@@ -1,0 +1,32 @@
+{
+  "apex fire protection": {
+    "account_id": "apex-fire-protection-b88c12",
+    "company_name": "Apex Fire Protection",
+    "source_file": "apex-fire-protection-demo.txt"
+  },
+  "ben's electric solutions": {
+    "account_id": "bens-electric-001",
+    "company_name": "Ben's Electric Solutions",
+    "source_file": "bens-electric-demo.txt"
+  },
+  "brightspark electrical": {
+    "account_id": "brightspark-electrical-f65626",
+    "company_name": "BrightSpark Electrical",
+    "source_file": "brightspark-electrical-demo.txt"
+  },
+  "guardian alarm": {
+    "account_id": "guardian-alarm-7821b7",
+    "company_name": "Guardian Alarm Services",
+    "source_file": "guardian-alarm-services-demo.txt"
+  },
+  "summit hvac": {
+    "account_id": "summit-hvac-16ef38",
+    "company_name": "Summit HVAC",
+    "source_file": "summit-hvac-demo.txt"
+  },
+  "trueflow sprinkler": {
+    "account_id": "trueflow-sprinkler-2ec5b1",
+    "company_name": "TrueFlow Sprinkler Systems",
+    "source_file": "trueflow-sprinkler-demo.txt"
+  }
+}
